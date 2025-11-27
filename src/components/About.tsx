@@ -53,6 +53,8 @@ const About = () => {
             <img
               src={profilePhoto}
               alt="Interior Architect Portrait"
+              width={768}
+              height={1024}
               className="w-full max-w-md rounded-sm shadow-lg"
             />
           </div>
