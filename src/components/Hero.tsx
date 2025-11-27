@@ -4,7 +4,7 @@ const Hero = () => {
   const [displayedText, setDisplayedText] = useState("");
   const [showCursor, setShowCursor] = useState(true);
   const [showSubtitle, setShowSubtitle] = useState(false);
-  const fullText = "INTERIOR ARCHITECT";
+  const fullText = "INTERIOR ARCHITECT & DESIGN";
 
   useEffect(() => {
     let currentIndex = 0;
