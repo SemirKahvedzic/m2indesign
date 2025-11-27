@@ -51,7 +51,7 @@ const Projects = () => {
               </div>
               <div className="mt-4">
                 <h3 className="text-2xl font-light mb-2">{project.title}</h3>
-                <p className="text-muted-foreground text-sm line-clamp-2">{project.description}</p>
+                <p className="text-muted-foreground text-sm">{project.description}</p>
               </div>
             </Link>
           ))}
