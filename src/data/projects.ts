@@ -19,7 +19,7 @@ export const projects: Project[] = [
   {
     id: 1,
     title: "Bjelasnica Apartman",
-    description: "Modern mountain apartment with sophisticated interior design featuring warm wood tones, integrated lighting, and contemporary furnishings",
+    description: "Modern mountain apartment with sophisticated interior design featuring warm wood tones, integrated lighting, and contemporary furnishings.",
     category: "Residential",
     image: bjelasnica1,
     images: [bjelasnica1, bjelasnica2, bjelasnica3, bjelasnica4],
