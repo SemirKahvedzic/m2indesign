@@ -9,6 +9,9 @@ import montessori3 from "@/assets/montessori-3.png";
 import ugostiteljski1 from "@/assets/ugostiteljski-1.png";
 import ugostiteljski2 from "@/assets/ugostiteljski-2.png";
 import ugostiteljski3 from "@/assets/ugostiteljski-3.png";
+import sarajevo1 from "@/assets/sarajevo-1.png";
+import sarajevo2 from "@/assets/sarajevo-2.png";
+import sarajevo3 from "@/assets/sarajevo-3.png";
 
 export interface Project {
   id: number;
@@ -47,6 +50,15 @@ export const projects: Project[] = [
     category: "Hospitality",
     image: ugostiteljski1,
     images: [ugostiteljski1, ugostiteljski2, ugostiteljski3],
+    featured: true,
+  },
+  {
+    id: 4,
+    title: "Sarajevo Apartman",
+    description: "Luminous urban apartment showcasing minimalist elegance with a pristine white and light gray palette. Featuring contemporary artwork, sculptural furniture pieces, and floor-to-ceiling windows that flood the space with natural light, creating a serene and sophisticated living environment.",
+    category: "Residential",
+    image: sarajevo1,
+    images: [sarajevo1, sarajevo2, sarajevo3],
     featured: true,
   },
 ];
