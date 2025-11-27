@@ -24,7 +24,7 @@ const Navigation = () => {
         isScrolled ? "bg-background/95 backdrop-blur-sm shadow-sm" : "bg-transparent"
       }`}
     >
-      <div className="container-custom section-padding py-0">
+      <div className="container-custom px-6 md:px-12 lg:px-24">
         <div className="flex items-center justify-between h-20">
           <button
             onClick={() => scrollToSection("home")}
