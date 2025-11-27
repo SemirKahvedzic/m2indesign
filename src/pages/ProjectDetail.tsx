@@ -84,6 +84,8 @@ const ProjectDetail = () => {
                   <img
                     src={images[currentImageIndex]}
                     alt={`${project.title} - Image ${currentImageIndex + 1}`}
+                    width={1600}
+                    height={1000}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -118,6 +120,8 @@ const ProjectDetail = () => {
                 <img
                   src={project.image}
                   alt={project.title}
+                  width={1600}
+                  height={1000}
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -139,6 +143,8 @@ const ProjectDetail = () => {
                     <img
                       src={img}
                       alt={`Thumbnail ${index + 1}`}
+                      width={200}
+                      height={200}
                       className="w-full h-full object-cover"
                     />
                   </button>
