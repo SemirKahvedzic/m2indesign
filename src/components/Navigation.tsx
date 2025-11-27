@@ -20,20 +20,23 @@ const Navigation = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-sm shadow-sm" : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        isScrolled 
+          ? "bg-background/98 backdrop-blur-md shadow-lg border-b border-border/50" 
+          : "bg-gradient-to-b from-background/80 to-transparent backdrop-blur-sm"
       }`}
     >
       <div className="container-custom px-6 md:px-12 lg:px-24">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-24">
           <button
             onClick={() => scrollToSection("home")}
-            className="text-xl font-light tracking-wider hover:opacity-70 transition-opacity"
+            className="relative text-2xl font-light tracking-[0.2em] hover:opacity-70 transition-all duration-300 group"
           >
-            m2indesign
+            <span className="relative z-10">m2indesign</span>
+            <span className="absolute inset-x-0 -bottom-1 h-px bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
           </button>
 
-          <div className="flex gap-8">
+          <div className="flex gap-10">
             {[
               { id: "home", label: "Home" },
               { id: "about", label: "About" },
@@ -43,9 +46,10 @@ const Navigation = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-sm tracking-wide hover:text-muted-foreground transition-colors"
+                className="relative text-sm font-light tracking-widest uppercase hover:text-primary transition-colors duration-300 group"
               >
                 {item.label}
+                <span className="absolute inset-x-0 -bottom-1 h-px bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
               </button>
             ))}
           </div>
