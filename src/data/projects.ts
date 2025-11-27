@@ -1,8 +1,8 @@
-// Import your Instagram project images here
-import livingRoom from "@/assets/project-living-room.jpg";
-import kitchen from "@/assets/project-kitchen.jpg";
-import bedroom from "@/assets/project-bedroom.jpg";
-import office from "@/assets/project-office.jpg";
+// Import your project images here
+import bjelasnica1 from "@/assets/bjelasnica-1.png";
+import bjelasnica2 from "@/assets/bjelasnica-2.png";
+import bjelasnica3 from "@/assets/bjelasnica-3.png";
+import bjelasnica4 from "@/assets/bjelasnica-4.png";
 
 export interface Project {
   id: number;
@@ -10,39 +10,19 @@ export interface Project {
   description: string;
   category: string;
   image: string;
+  images?: string[]; // Multiple images for project gallery
   featured?: boolean;
 }
 
-// Add your Instagram projects here - just import the image and add a new object
+// Add your projects here
 export const projects: Project[] = [
   {
     id: 1,
-    title: "Living Room",
-    description: "Modern minimalist living space",
+    title: "Bjelasnica Apartman",
+    description: "Modern mountain apartment with sophisticated interior design featuring warm wood tones, integrated lighting, and contemporary furnishings",
     category: "Residential",
-    image: livingRoom,
+    image: bjelasnica1,
+    images: [bjelasnica1, bjelasnica2, bjelasnica3, bjelasnica4],
     featured: true,
-  },
-  {
-    id: 2,
-    title: "Kitchen",
-    description: "Contemporary kitchen design",
-    category: "Residential",
-    image: kitchen,
-    featured: true,
-  },
-  {
-    id: 3,
-    title: "Bedroom",
-    description: "Serene bedroom retreat",
-    category: "Residential",
-    image: bedroom,
-  },
-  {
-    id: 4,
-    title: "Home Office",
-    description: "Functional workspace design",
-    category: "Residential",
-    image: office,
   },
 ];
