@@ -2,12 +2,12 @@ import { Mail, Phone, MapPin, Instagram, Send, Calendar } from "lucide-react";
 
 const Contact = () => {
   return (
-    <section id="contact" className="section-padding bg-primary text-primary-foreground">
+    <section id="contact" className="section-padding bg-background">
       <div className="container-custom">
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-5xl md:text-6xl font-light mb-6">Get In Touch</h2>
-          <p className="text-xl text-primary-foreground/80 max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Ready to transform your space? Let&apos;s discuss how my interior architecture expertise can bring your vision to life.
           </p>
         </div>
