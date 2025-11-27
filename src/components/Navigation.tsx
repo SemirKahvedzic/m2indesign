@@ -56,7 +56,7 @@ const Navigation = () => {
         <div className="container-custom md:px-12 lg:px-24 px-0">
           <div className="flex items-center justify-between h-24">
             <button onClick={() => scrollToSection("home")} className="relative text-2xl font-light tracking-[0.2em] hover:opacity-70 transition-all duration-300 group">
-              <span className="relative z-10">m2indesign</span>
+              <span className="relative z-10">m²indesign</span>
               <span className="absolute inset-x-0 -bottom-1 h-px bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
             </button>
 
