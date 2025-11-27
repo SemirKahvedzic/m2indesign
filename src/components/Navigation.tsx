@@ -12,18 +12,22 @@ const Navigation = () => {
 
       // Determine active section based on scroll position
       const sections = ["home", "about", "projects", "contact"];
-      const scrollPosition = window.scrollY + window.innerHeight / 3; // Check top third of viewport
+      const scrollPosition = window.scrollY + 200; // Check from top of viewport with offset
 
-      for (let i = sections.length - 1; i >= 0; i--) {
-        const section = document.getElementById(sections[i]);
+      // Start from the end and find the first section we've scrolled past
+      let currentSection = "home";
+      
+      for (const sectionId of sections) {
+        const section = document.getElementById(sectionId);
         if (section) {
-          const sectionTop = section.offsetTop;
+          const sectionTop = section.offsetTop - 150; // Account for fixed nav
           if (scrollPosition >= sectionTop) {
-            setActiveSection(sections[i]);
-            break;
+            currentSection = sectionId;
           }
         }
       }
+
+      setActiveSection(currentSection);
     };
 
     handleScroll(); // Call once on mount
