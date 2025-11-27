@@ -60,7 +60,7 @@ const Projects = () => {
         </div>
 
         {/* Instagram CTA */}
-        <div className="mt-16 text-center">
+        <div className="mt-24 md:mt-32 text-center">
           <p className="text-muted-foreground mb-4">Follow me on Instagram for more projects</p>
           <a
             href="https://www.instagram.com/m2indesign/"
