@@ -6,6 +6,9 @@ import bjelasnica4 from "@/assets/bjelasnica-4.png";
 import montessori1 from "@/assets/montessori-1.png";
 import montessori2 from "@/assets/montessori-2.png";
 import montessori3 from "@/assets/montessori-3.png";
+import ugostiteljski1 from "@/assets/ugostiteljski-1.png";
+import ugostiteljski2 from "@/assets/ugostiteljski-2.png";
+import ugostiteljski3 from "@/assets/ugostiteljski-3.png";
 
 export interface Project {
   id: number;
@@ -35,6 +38,15 @@ export const projects: Project[] = [
     category: "Commercial",
     image: montessori1,
     images: [montessori1, montessori2, montessori3],
+    featured: true,
+  },
+  {
+    id: 3,
+    title: "Ugostiteljski Objekat",
+    description: "Contemporary cafe and restaurant space combining elegant dark accent walls, warm wood elements, and distinctive patterned flooring. The design creates an inviting atmosphere with sophisticated lighting, versatile seating arrangements, and a striking bar area perfect for both casual dining and social gatherings.",
+    category: "Hospitality",
+    image: ugostiteljski1,
+    images: [ugostiteljski1, ugostiteljski2, ugostiteljski3],
     featured: true,
   },
 ];
