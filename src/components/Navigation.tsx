@@ -79,8 +79,11 @@ const Navigation = () => {
       {/* Mobile Menu Overlay */}
       {isMobileMenuOpen && <div className="fixed inset-0 bg-background/95 backdrop-blur-md z-40 md:hidden" onClick={() => setIsMobileMenuOpen(false)}>
           <div className="flex flex-col items-center justify-center min-h-screen gap-8 px-6">
-            {menuItems.map(item => <button key={item.id} onClick={() => scrollToSection(item.id)} className={`text-3xl font-light tracking-widest uppercase transition-colors duration-300 ${activeSection === item.id ? "text-primary" : "hover:text-primary"}`}>
+            {menuItems.map(item => <button key={item.id} onClick={() => scrollToSection(item.id)} className={`relative text-3xl font-light tracking-widest uppercase transition-colors duration-300 ${activeSection === item.id ? "text-primary" : "hover:text-primary"}`}>
                 {item.label}
+                {activeSection === item.id && (
+                  <span className="absolute inset-x-0 -bottom-2 h-0.5 bg-primary" />
+                )}
               </button>)}
           </div>
         </div>}
