@@ -1,0 +1,155 @@
+import { useParams, Link } from "react-router-dom";
+import { projects } from "@/data/projects";
+import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
+import { useState } from "react";
+
+const ProjectDetail = () => {
+  const { id } = useParams();
+  const project = projects.find((p) => p.id === Number(id));
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  if (!project) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <div className="text-center">
+          <h1 className="text-4xl font-light mb-4">Project not found</h1>
+          <Link to="/" className="text-primary hover:text-muted-foreground transition-colors">
+            Return to Home
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  const images = project.images || [project.image];
+
+  const nextImage = () => {
+    setCurrentImageIndex((prev) => (prev + 1) % images.length);
+  };
+
+  const prevImage = () => {
+    setCurrentImageIndex((prev) => (prev - 1 + images.length) % images.length);
+  };
+
+  return (
+    <div className="min-h-screen bg-background">
+      {/* Navigation */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm shadow-sm">
+        <div className="container-custom px-6 md:px-12 lg:px-24">
+          <div className="flex items-center justify-between h-20">
+            <Link
+              to="/"
+              className="text-xl font-light tracking-wider hover:opacity-70 transition-opacity"
+            >
+              m2indesign
+            </Link>
+            <Link
+              to="/#projects"
+              className="flex items-center gap-2 text-sm tracking-wide hover:text-muted-foreground transition-colors"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              Back to Projects
+            </Link>
+          </div>
+        </div>
+      </nav>
+
+      {/* Content */}
+      <div className="pt-32 pb-20 section-padding">
+        <div className="container-custom">
+          {/* Project Header */}
+          <div className="mb-12">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="text-sm tracking-wide text-muted-foreground">
+                {project.category}
+              </span>
+              {project.featured && (
+                <span className="px-3 py-1 text-xs tracking-wide bg-primary text-primary-foreground rounded-sm">
+                  Featured
+                </span>
+              )}
+            </div>
+            <h1 className="text-5xl md:text-6xl font-light mb-6">{project.title}</h1>
+            <p className="text-xl text-muted-foreground max-w-3xl leading-relaxed">
+              {project.description}
+            </p>
+          </div>
+
+          {/* Image Gallery */}
+          <div className="space-y-8">
+            {/* Main Image with Navigation */}
+            {images.length > 1 ? (
+              <div className="relative group">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-sm bg-muted">
+                  <img
+                    src={images[currentImageIndex]}
+                    alt={`${project.title} - Image ${currentImageIndex + 1}`}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                {/* Navigation Arrows */}
+                {images.length > 1 && (
+                  <>
+                    <button
+                      onClick={prevImage}
+                      className="absolute left-4 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background p-3 rounded-full transition-all opacity-0 group-hover:opacity-100"
+                      aria-label="Previous image"
+                    >
+                      <ChevronLeft className="w-6 h-6" />
+                    </button>
+                    <button
+                      onClick={nextImage}
+                      className="absolute right-4 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background p-3 rounded-full transition-all opacity-0 group-hover:opacity-100"
+                      aria-label="Next image"
+                    >
+                      <ChevronRight className="w-6 h-6" />
+                    </button>
+                  </>
+                )}
+
+                {/* Image Counter */}
+                <div className="absolute bottom-4 right-4 bg-background/90 px-4 py-2 rounded-sm text-sm">
+                  {currentImageIndex + 1} / {images.length}
+                </div>
+              </div>
+            ) : (
+              <div className="aspect-[16/10] overflow-hidden rounded-sm bg-muted">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            )}
+
+            {/* Thumbnail Navigation */}
+            {images.length > 1 && (
+              <div className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4">
+                {images.map((img, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setCurrentImageIndex(index)}
+                    className={`aspect-square overflow-hidden rounded-sm transition-all ${
+                      currentImageIndex === index
+                        ? "ring-2 ring-primary opacity-100"
+                        : "opacity-60 hover:opacity-100"
+                    }`}
+                  >
+                    <img
+                      src={img}
+                      alt={`Thumbnail ${index + 1}`}
+                      className="w-full h-full object-cover"
+                    />
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProjectDetail;

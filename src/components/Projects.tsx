@@ -1,5 +1,6 @@
 import { projects } from "@/data/projects";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 const Projects = () => {
   const [filter, setFilter] = useState<string>("All");
@@ -33,9 +34,10 @@ const Projects = () => {
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
-            <div
+            <Link
               key={project.id}
-              className="group cursor-pointer overflow-hidden rounded-sm animate-fade-in"
+              to={`/project/${project.id}`}
+              className="group cursor-pointer overflow-hidden rounded-sm animate-fade-in block"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-muted">
                 <img
@@ -49,9 +51,9 @@ const Projects = () => {
               </div>
               <div className="mt-4">
                 <h3 className="text-2xl font-light mb-2">{project.title}</h3>
-                <p className="text-muted-foreground text-sm">{project.description}</p>
+                <p className="text-muted-foreground text-sm line-clamp-2">{project.description}</p>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
 
