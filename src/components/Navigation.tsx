@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -11,6 +12,32 @@ const Navigation = () => {
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const observerOptions = {
+      root: null,
+      rootMargin: "-50% 0px -50% 0px",
+      threshold: 0,
+    };
+
+    const observerCallback = (entries: IntersectionObserverEntry[]) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          setActiveSection(entry.target.id);
+        }
+      });
+    };
+
+    const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+    const sections = ["home", "about", "projects", "contact"];
+    sections.forEach((id) => {
+      const element = document.getElementById(id);
+      if (element) observer.observe(element);
+    });
+
+    return () => observer.disconnect();
   }, []);
 
   const scrollToSection = (id: string) => {
@@ -53,10 +80,18 @@ const Navigation = () => {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="relative text-sm font-light tracking-widest uppercase hover:text-primary transition-colors duration-300 group"
+                  className={`relative text-sm font-light tracking-widest uppercase transition-colors duration-300 group ${
+                    activeSection === item.id ? "text-primary" : "hover:text-primary"
+                  }`}
                 >
                   {item.label}
-                  <span className="absolute inset-x-0 -bottom-1 h-px bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
+                  <span
+                    className={`absolute inset-x-0 -bottom-1 h-px bg-primary transition-transform duration-300 origin-left ${
+                      activeSection === item.id
+                        ? "scale-x-100"
+                        : "scale-x-0 group-hover:scale-x-100"
+                    }`}
+                  />
                 </button>
               ))}
             </div>
@@ -88,7 +123,9 @@ const Navigation = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-3xl font-light tracking-widest uppercase hover:text-primary transition-colors duration-300"
+                className={`text-3xl font-light tracking-widest uppercase transition-colors duration-300 ${
+                  activeSection === item.id ? "text-primary" : "hover:text-primary"
+                }`}
               >
                 {item.label}
               </button>
