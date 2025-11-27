@@ -24,14 +24,14 @@ const Hero = () => {
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center section-padding">
-      <div className="container-custom text-center">
-        <h1 className="text-6xl md:text-8xl font-light tracking-tight mb-6 min-h-[1.2em]">
+      <div className="container-custom text-center px-4">
+        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-light tracking-tight mb-6 min-h-[1.2em] break-words">
           {displayedText}
           {showCursor && (
             <span className="inline-block w-1 h-[0.9em] bg-foreground ml-2 animate-pulse" />
           )}
         </h1>
-        <p className={`text-xl md:text-2xl text-muted-foreground font-light tracking-wide transition-opacity duration-700 ${showSubtitle ? 'opacity-100' : 'opacity-0'}`}>
+        <p className={`text-lg sm:text-xl md:text-2xl text-muted-foreground font-light tracking-wide transition-opacity duration-700 ${showSubtitle ? 'opacity-100' : 'opacity-0'}`}>
           Creating beautiful and functional spaces
         </p>
       </div>
