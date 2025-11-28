@@ -35,9 +35,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">LinkedIn</p>
-                  <a href="https://www.linkedin.com/in/cisicmerima/" target="_blank" rel="noopener noreferrer" className="text-sm md:text-lg hover:text-primary transition-colors">
-                    Merima Cisic
-                  </a>
+                  <a href="https://www.linkedin.com/in/cisicmerima/" target="_blank" rel="noopener noreferrer" className="text-sm md:text-lg hover:text-primary transition-colors">Merima Ćišić</a>
                 </div>
               </div>
 
