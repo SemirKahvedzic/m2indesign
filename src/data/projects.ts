@@ -27,7 +27,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
-    title: "Bjelašnica Apartmen",
+    title: "Bjelašnica Apartment",
     description: "Modern mountain apartment with sophisticated interior design featuring warm wood tones, integrated lighting, and contemporary furnishings.",
     category: "Residential",
     image: bjelasnica1,
@@ -54,7 +54,7 @@ export const projects: Project[] = [
   },
   {
     id: 4,
-    title: "Sarajevo Apartman",
+    title: "Sarajevo Apartment",
     description: "Luminous urban apartment showcasing minimalist elegance with a pristine white and light gray palette. Featuring contemporary artwork, sculptural furniture pieces, and floor-to-ceiling windows that flood the space with natural light, creating a serene and sophisticated living environment.",
     category: "Residential",
     image: sarajevo1,
