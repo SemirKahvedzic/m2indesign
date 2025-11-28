@@ -4,29 +4,24 @@ import { GraduationCap, Briefcase } from "lucide-react";
 const About = () => {
   const experience = [
     {
-      role: "Senior Interior Architect",
-      company: "m2indesign",
-      period: "2018 - Present",
-      description: "Leading residential and commercial interior design projects, specializing in modern minimalist aesthetics",
+      role: "Interior Designer",
+      company: "Four Lines",
+      period: "Jan 2024 - Jun 2025",
+      description: "Creating innovative interior design solutions for residential and commercial spaces in Sarajevo",
     },
     {
       role: "Interior Designer",
-      company: "Design Studio",
-      period: "2015 - 2018",
-      description: "Worked on diverse projects ranging from luxury apartments to boutique hotels",
+      company: "Projektni biro Arhitekt",
+      period: "Nov 2021 - Apr 2023",
+      description: "Worked on diverse architectural and interior design projects across Bosnia and Herzegovina",
     },
   ];
 
   const education = [
     {
-      degree: "Master of Architecture",
-      institution: "University of Architecture",
-      year: "2015",
-    },
-    {
       degree: "Bachelor of Interior Design",
-      institution: "School of Design",
-      year: "2013",
+      institution: "University Džemal Bijedić Mostar",
+      year: "2017 - 2021",
     },
   ];
 
