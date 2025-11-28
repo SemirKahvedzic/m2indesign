@@ -39,9 +39,10 @@ const ProjectDetail = () => {
           <div className="flex items-center justify-between h-20">
             <Link
               to="/"
-              className="text-xl font-light tracking-wider hover:opacity-70 transition-opacity"
+              className="relative text-lg md:text-2xl font-light tracking-[0.2em] hover:opacity-70 transition-all duration-300 group"
             >
-              m2indesign
+              <span className="relative z-10">m²indesign</span>
+              <span className="absolute inset-x-0 -bottom-1 h-px bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
             </Link>
             <Link
               to="/#projects"
