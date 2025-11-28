@@ -273,11 +273,6 @@ const ProjectDetail = () => {
               </div>
             </div>
           )}
-
-          {/* Instructions */}
-          <div className="absolute bottom-24 left-1/2 -translate-x-1/2 text-center text-sm text-muted-foreground">
-            <p>Press <kbd className="px-2 py-1 bg-background/50 rounded">ESC</kbd> to exit • Use <kbd className="px-2 py-1 bg-background/50 rounded">←</kbd> <kbd className="px-2 py-1 bg-background/50 rounded">→</kbd> to navigate</p>
-          </div>
         </div>
       )}
     </div>
