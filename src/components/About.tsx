@@ -33,15 +33,22 @@ const About = () => {
         <div className="grid md:grid-cols-2 gap-12 items-start mb-16">
           <div>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              With years of experience in interior architecture, I specialize in creating
-              spaces that blend aesthetic beauty with practical functionality. Every
-              project is approached with careful attention to detail, understanding of
-              spatial relationships, and a commitment to bringing your vision to life.
+              I'm Merima Ćišić, an interior designer based in Sarajevo, Bosnia and Herzegovina. 
+              Since graduating from the University Džemal Bijedić Mostar with a Bachelor's degree 
+              in Interior Design in 2021, I've dedicated myself to transforming spaces into beautiful, 
+              functional environments that reflect the unique character of each client.
+            </p>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+              My professional journey has taken me through diverse projects across Bosnia and Herzegovina, 
+              from residential apartments to commercial hospitality spaces and educational environments. 
+              Currently working at Four Lines, I focus on creating innovative interior design solutions 
+              that blend aesthetic sophistication with practical functionality, always maintaining a 
+              careful attention to detail and spatial harmony.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              My design philosophy centers on creating timeless, elegant interiors that
-              reflect the unique personality and needs of each client while maintaining
-              harmony with the surrounding environment.
+              My design philosophy centers on creating timeless, elegant interiors that honor both 
+              the client's vision and the space's architectural identity. Each project is an opportunity 
+              to craft environments that inspire, comfort, and endure.
             </p>
           </div>
           <div className="flex justify-center">
