@@ -1,6 +1,5 @@
 import profilePhoto from "@/assets/profile.png";
 import { GraduationCap, Briefcase } from "lucide-react";
-import DimensionLine from "./DimensionLine";
 
 const About = () => {
   const experience = [
@@ -33,11 +32,6 @@ const About = () => {
 
   return (
     <section id="about" className="relative section-padding bg-card">
-      {/* Architectural Dimension Lines */}
-      <DimensionLine orientation="horizontal" position="top" length="30%" label="PROFILE" delay={200} />
-      <DimensionLine orientation="vertical" position="left" length="40%" delay={400} />
-      <DimensionLine orientation="horizontal" position="bottom" length="25%" delay={600} />
-      
       <div className="container-custom">
         <h2 className="text-5xl md:text-6xl font-light mb-16 text-center">About Me</h2>
         
