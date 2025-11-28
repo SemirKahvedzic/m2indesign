@@ -23,8 +23,61 @@ const Hero = () => {
   }, []);
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center section-padding">
-      <div className="container-custom text-center px-4">
+    <section id="home" className="relative min-h-screen flex items-center justify-center section-padding overflow-hidden">
+      {/* Architectural Grid Background */}
+      <div className="absolute inset-0 opacity-[0.15] pointer-events-none">
+        {/* Main Grid */}
+        <div 
+          className="absolute inset-0" 
+          style={{
+            backgroundImage: `
+              linear-gradient(to right, hsl(var(--foreground) / 0.1) 1px, transparent 1px),
+              linear-gradient(to bottom, hsl(var(--foreground) / 0.1) 1px, transparent 1px)
+            `,
+            backgroundSize: '80px 80px'
+          }}
+        />
+        
+        {/* Fine Grid Overlay */}
+        <div 
+          className="absolute inset-0" 
+          style={{
+            backgroundImage: `
+              linear-gradient(to right, hsl(var(--foreground) / 0.05) 1px, transparent 1px),
+              linear-gradient(to bottom, hsl(var(--foreground) / 0.05) 1px, transparent 1px)
+            `,
+            backgroundSize: '20px 20px'
+          }}
+        />
+
+        {/* Measurement Marks - Top */}
+        <div className="absolute top-0 left-0 right-0 h-8 flex justify-between items-end px-8">
+          {Array.from({ length: 12 }).map((_, i) => (
+            <div key={`top-${i}`} className="flex flex-col items-center">
+              <div className="w-px h-3 bg-foreground/20" />
+              {i % 3 === 0 && <div className="w-px h-5 bg-foreground/30 -mt-3" />}
+            </div>
+          ))}
+        </div>
+
+        {/* Measurement Marks - Left */}
+        <div className="absolute left-0 top-0 bottom-0 w-8 flex flex-col justify-between items-end py-8">
+          {Array.from({ length: 8 }).map((_, i) => (
+            <div key={`left-${i}`} className="flex items-center">
+              {i % 2 === 0 && <div className="h-px w-5 bg-foreground/30 mr-1" />}
+              <div className="h-px w-3 bg-foreground/20" />
+            </div>
+          ))}
+        </div>
+
+        {/* Corner Reference Marks */}
+        <div className="absolute top-4 left-4 w-8 h-8 border-l-2 border-t-2 border-foreground/20" />
+        <div className="absolute top-4 right-4 w-8 h-8 border-r-2 border-t-2 border-foreground/20" />
+        <div className="absolute bottom-4 left-4 w-8 h-8 border-l-2 border-b-2 border-foreground/20" />
+        <div className="absolute bottom-4 right-4 w-8 h-8 border-r-2 border-b-2 border-foreground/20" />
+      </div>
+
+      <div className="container-custom text-center px-4 relative z-10">
         <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-light tracking-tight mb-6 min-h-[1.2em] break-words">
           {displayedText}
           {showCursor && (
