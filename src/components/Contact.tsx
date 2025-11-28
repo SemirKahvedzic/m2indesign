@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Instagram, Send, Calendar } from "lucide-react";
+import { Mail, MapPin, Instagram, Send, Linkedin } from "lucide-react";
 const Contact = () => {
   return <section id="contact" className="relative section-padding bg-background">
       <div className="container-custom">
@@ -31,12 +31,12 @@ const Contact = () => {
 
               <div className="flex items-start gap-3 md:gap-4">
                 <div className="w-10 h-10 md:w-12 md:h-12 rounded-sm bg-accent flex items-center justify-center flex-shrink-0">
-                  <Phone className="w-4 h-4 md:w-5 md:h-5 text-accent-foreground" />
+                  <Linkedin className="w-4 h-4 md:w-5 md:h-5 text-accent-foreground" />
                 </div>
                 <div>
-                  <p className="text-xs md:text-sm text-muted-foreground mb-1">Phone</p>
-                  <a href="tel:+1234567890" className="text-sm md:text-lg hover:text-primary transition-colors">
-                    +1 (234) 567-890
+                  <p className="text-xs md:text-sm text-muted-foreground mb-1">LinkedIn</p>
+                  <a href="https://www.linkedin.com/in/cisicmerima/" target="_blank" rel="noopener noreferrer" className="text-sm md:text-lg hover:text-primary transition-colors">
+                    Merima Cisic
                   </a>
                 </div>
               </div>
@@ -68,11 +68,6 @@ const Contact = () => {
               <a href="mailto:contact@m2indesign.com" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 bg-primary text-primary-foreground rounded-sm hover:opacity-90 transition-opacity text-sm md:text-base">
                 <Send className="w-4 h-4 md:w-5 md:h-5" />
                 Send Email
-              </a>
-
-              <a href="tel:+1234567890" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 border-2 border-border rounded-sm hover:bg-accent transition-colors text-sm md:text-base">
-                <Calendar className="w-4 h-4 md:w-5 md:h-5" />
-                Schedule Consultation
               </a>
 
               <a href="https://www.instagram.com/m2indesign/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 border-2 border-border rounded-sm hover:bg-accent transition-colors text-sm md:text-base">
