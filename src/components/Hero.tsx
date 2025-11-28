@@ -24,8 +24,24 @@ const Hero = () => {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center section-padding overflow-hidden">
+      {/* Video Background */}
+      <div className="absolute inset-0 w-full h-full overflow-hidden">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover"
+        >
+          {/* Replace this source with your own interior architecture video */}
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-modern-minimalist-architecture-interior-4833-large.mp4" type="video/mp4" />
+        </video>
+        {/* Dark overlay for better text readability */}
+        <div className="absolute inset-0 bg-background/70" />
+      </div>
+
       {/* Architectural Grid Background */}
-      <div className="absolute inset-0 opacity-[0.15] pointer-events-none">
+      <div className="absolute inset-0 opacity-[0.08] pointer-events-none z-10">
         {/* Main Grid */}
         <div 
           className="absolute inset-0" 
@@ -77,7 +93,7 @@ const Hero = () => {
         <div className="absolute bottom-4 right-4 w-8 h-8 border-r-2 border-b-2 border-foreground/20" />
       </div>
 
-      <div className="container-custom text-center px-4 relative z-10">
+      <div className="container-custom text-center px-4 relative z-20">
         <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-light tracking-tight mb-6 min-h-[1.2em] break-words">
           {displayedText}
           {showCursor && (
