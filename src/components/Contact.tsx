@@ -1,8 +1,6 @@
 import { Mail, Phone, MapPin, Instagram, Send, Calendar } from "lucide-react";
-
 const Contact = () => {
-  return (
-    <section id="contact" className="relative section-padding bg-background">
+  return <section id="contact" className="relative section-padding bg-background">
       <div className="container-custom">
         {/* Header */}
         <div className="text-center mb-8 md:mb-16">
@@ -25,10 +23,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">Email</p>
-                  <a
-                    href="mailto:contact@m2indesign.com"
-                    className="text-sm md:text-lg hover:text-primary transition-colors break-all"
-                  >
+                  <a href="mailto:contact@m2indesign.com" className="text-sm md:text-lg hover:text-primary transition-colors break-all">
                     contact@m2indesign.com
                   </a>
                 </div>
@@ -40,10 +35,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">Phone</p>
-                  <a
-                    href="tel:+1234567890"
-                    className="text-sm md:text-lg hover:text-primary transition-colors"
-                  >
+                  <a href="tel:+1234567890" className="text-sm md:text-lg hover:text-primary transition-colors">
                     +1 (234) 567-890
                   </a>
                 </div>
@@ -55,7 +47,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">Location</p>
-                  <p className="text-sm md:text-lg">New York, NY</p>
+                  <p className="text-sm md:text-lg">Sarajevo, Bosnia and Herzegovina</p>
                 </div>
               </div>
             </div>
@@ -73,28 +65,17 @@ const Contact = () => {
             </p>
 
             <div className="space-y-3 md:space-y-4">
-              <a
-                href="mailto:contact@m2indesign.com"
-                className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 bg-primary text-primary-foreground rounded-sm hover:opacity-90 transition-opacity text-sm md:text-base"
-              >
+              <a href="mailto:contact@m2indesign.com" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 bg-primary text-primary-foreground rounded-sm hover:opacity-90 transition-opacity text-sm md:text-base">
                 <Send className="w-4 h-4 md:w-5 md:h-5" />
                 Send Email
               </a>
 
-              <a
-                href="tel:+1234567890"
-                className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 border-2 border-border rounded-sm hover:bg-accent transition-colors text-sm md:text-base"
-              >
+              <a href="tel:+1234567890" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 border-2 border-border rounded-sm hover:bg-accent transition-colors text-sm md:text-base">
                 <Calendar className="w-4 h-4 md:w-5 md:h-5" />
                 Schedule Consultation
               </a>
 
-              <a
-                href="https://www.instagram.com/m2indesign/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 border-2 border-border rounded-sm hover:bg-accent transition-colors text-sm md:text-base"
-              >
+              <a href="https://www.instagram.com/m2indesign/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 border-2 border-border rounded-sm hover:bg-accent transition-colors text-sm md:text-base">
                 <Instagram className="w-4 h-4 md:w-5 md:h-5" />
                 Connect on Instagram
               </a>
@@ -117,8 +98,6 @@ const Contact = () => {
           </p>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Contact;
