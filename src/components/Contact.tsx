@@ -23,8 +23,8 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">Email</p>
-                  <a href="mailto:contact@m2indesign.com" className="text-sm md:text-lg hover:text-primary transition-colors break-all">
-                    contact@m2indesign.com
+                  <a href="mailto:cisicmerima98@gmail.com" className="text-sm md:text-lg hover:text-primary transition-colors break-all">
+                    cisicmerima98@gmail.com
                   </a>
                 </div>
               </div>
@@ -65,7 +65,7 @@ const Contact = () => {
             </p>
 
             <div className="space-y-3 md:space-y-4">
-              <a href="mailto:contact@m2indesign.com" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 bg-primary text-primary-foreground rounded-sm hover:opacity-90 transition-opacity text-sm md:text-base">
+              <a href="mailto:cisicmerima98@gmail.com" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 bg-primary text-primary-foreground rounded-sm hover:opacity-90 transition-opacity text-sm md:text-base">
                 <Send className="w-4 h-4 md:w-5 md:h-5" />
                 Send Email
               </a>
