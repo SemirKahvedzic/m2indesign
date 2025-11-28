@@ -33,8 +33,7 @@ const Hero = () => {
           playsInline
           className="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover"
         >
-          {/* Replace this source with your own interior architecture video */}
-          <source src="https://assets.mixkit.co/videos/preview/mixkit-modern-minimalist-architecture-interior-4833-large.mp4" type="video/mp4" />
+          <source src="/hero-video.mp4" type="video/mp4" />
         </video>
         {/* Dark overlay for better text readability */}
         <div className="absolute inset-0 bg-background/70" />
