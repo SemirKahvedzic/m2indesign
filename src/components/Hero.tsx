@@ -4,6 +4,7 @@ const Hero = () => {
   const [displayedText, setDisplayedText] = useState("");
   const [showCursor, setShowCursor] = useState(true);
   const [showSubtitle, setShowSubtitle] = useState(false);
+  const [videoLoaded, setVideoLoaded] = useState(false);
   const fullText = "INTERIOR ARCHITECT & DESIGN";
 
   useEffect(() => {
@@ -25,12 +26,13 @@ const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center section-padding overflow-hidden">
       {/* Video Background */}
-      <div className="absolute inset-0 w-full h-full overflow-hidden">
+      <div className={`absolute inset-0 w-full h-full overflow-hidden transition-opacity duration-1000 ${videoLoaded ? 'opacity-100' : 'opacity-0'}`}>
         <video
           autoPlay
           loop
           muted
           playsInline
+          onLoadedData={() => setVideoLoaded(true)}
           className="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover"
         >
           <source src="/hero-video.mp4" type="video/mp4" />
