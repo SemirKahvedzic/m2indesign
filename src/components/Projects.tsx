@@ -2,7 +2,6 @@ import { projects } from "@/data/projects";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import DimensionLine from "./DimensionLine";
-import FadeInView from "./FadeInView";
 
 const Projects = () => {
   const [filter, setFilter] = useState<string>("All");
@@ -40,30 +39,29 @@ const Projects = () => {
 
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredProjects.map((project, index) => (
-            <FadeInView key={project.id} delay={index * 100}>
-              <Link
-                to={`/project/${project.id}`}
-                className="group cursor-pointer overflow-hidden rounded-sm block"
-              >
-                <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    width={800}
-                    height={600}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <span className="text-white text-sm tracking-wide">{project.category}</span>
-                  </div>
+          {filteredProjects.map((project) => (
+            <Link
+              key={project.id}
+              to={`/project/${project.id}`}
+              className="group cursor-pointer overflow-hidden rounded-sm block"
+            >
+              <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  width={800}
+                  height={600}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                  <span className="text-white text-sm tracking-wide">{project.category}</span>
                 </div>
-                <div className="mt-4">
-                  <h3 className="text-2xl font-light mb-2">{project.title}</h3>
-                  <p className="text-muted-foreground text-sm">{project.description}</p>
-                </div>
-              </Link>
-            </FadeInView>
+              </div>
+              <div className="mt-4">
+                <h3 className="text-2xl font-light mb-2">{project.title}</h3>
+                <p className="text-muted-foreground text-sm">{project.description}</p>
+              </div>
+            </Link>
           ))}
         </div>
 
