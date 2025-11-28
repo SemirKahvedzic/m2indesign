@@ -1,12 +1,13 @@
 import { useParams, Link } from "react-router-dom";
 import { projects } from "@/data/projects";
-import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
-import { useState } from "react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
+import { useState, useEffect } from "react";
 
 const ProjectDetail = () => {
   const { id } = useParams();
   const project = projects.find((p) => p.id === Number(id));
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   if (!project) {
     return (
@@ -30,6 +31,28 @@ const ProjectDetail = () => {
   const prevImage = () => {
     setCurrentImageIndex((prev) => (prev - 1 + images.length) % images.length);
   };
+
+  const toggleFullscreen = () => {
+    setIsFullscreen(!isFullscreen);
+  };
+
+  // Handle keyboard navigation in fullscreen
+  useEffect(() => {
+    if (!isFullscreen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setIsFullscreen(false);
+      } else if (e.key === "ArrowRight") {
+        nextImage();
+      } else if (e.key === "ArrowLeft") {
+        prevImage();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isFullscreen]);
 
   return (
     <div className="min-h-screen bg-background">
@@ -87,8 +110,18 @@ const ProjectDetail = () => {
                     alt={`${project.title} - Image ${currentImageIndex + 1}`}
                     width={1600}
                     height={1000}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover cursor-pointer"
+                    onClick={toggleFullscreen}
                   />
+                  
+                  {/* Fullscreen Button */}
+                  <button
+                    onClick={toggleFullscreen}
+                    className="absolute top-4 right-4 bg-background/90 hover:bg-background p-2.5 rounded-full transition-all opacity-0 group-hover:opacity-100 z-10"
+                    aria-label="View fullscreen"
+                  >
+                    <Maximize2 className="w-5 h-5" />
+                  </button>
                 </div>
 
                 {/* Navigation Arrows */}
@@ -117,14 +150,24 @@ const ProjectDetail = () => {
                 </div>
               </div>
             ) : (
-              <div className="aspect-[16/10] overflow-hidden rounded-sm bg-muted">
+              <div className="relative group aspect-[16/10] overflow-hidden rounded-sm bg-muted">
                 <img
                   src={project.image}
                   alt={project.title}
                   width={1600}
                   height={1000}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover cursor-pointer"
+                  onClick={toggleFullscreen}
                 />
+                
+                {/* Fullscreen Button */}
+                <button
+                  onClick={toggleFullscreen}
+                  className="absolute top-4 right-4 bg-background/90 hover:bg-background p-2.5 rounded-full transition-all opacity-0 group-hover:opacity-100 z-10"
+                  aria-label="View fullscreen"
+                >
+                  <Maximize2 className="w-5 h-5" />
+                </button>
               </div>
             )}
 
@@ -155,6 +198,88 @@ const ProjectDetail = () => {
           </div>
         </div>
       </div>
+
+      {/* Fullscreen Modal */}
+      {isFullscreen && (
+        <div className="fixed inset-0 z-[100] bg-background/98 backdrop-blur-sm animate-fade-in">
+          {/* Close Button */}
+          <button
+            onClick={toggleFullscreen}
+            className="absolute top-6 right-6 z-50 bg-background/90 hover:bg-background p-3 rounded-full transition-all"
+            aria-label="Close fullscreen"
+          >
+            <X className="w-6 h-6" />
+          </button>
+
+          {/* Image Counter */}
+          {images.length > 1 && (
+            <div className="absolute top-6 left-6 z-50 bg-background/90 px-4 py-2 rounded-sm text-sm">
+              {currentImageIndex + 1} / {images.length}
+            </div>
+          )}
+
+          {/* Fullscreen Image Container */}
+          <div className="relative w-full h-full flex items-center justify-center p-4 md:p-8">
+            <img
+              src={images[currentImageIndex]}
+              alt={`${project.title} - Image ${currentImageIndex + 1}`}
+              className="max-w-full max-h-full object-contain"
+            />
+
+            {/* Navigation Arrows for Multiple Images */}
+            {images.length > 1 && (
+              <>
+                <button
+                  onClick={prevImage}
+                  className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background p-4 rounded-full transition-all"
+                  aria-label="Previous image"
+                >
+                  <ChevronLeft className="w-6 h-6" />
+                </button>
+                <button
+                  onClick={nextImage}
+                  className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background p-4 rounded-full transition-all"
+                  aria-label="Next image"
+                >
+                  <ChevronRight className="w-6 h-6" />
+                </button>
+              </>
+            )}
+          </div>
+
+          {/* Thumbnail Navigation */}
+          {images.length > 1 && (
+            <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background/95 to-transparent">
+              <div className="container-custom max-w-5xl mx-auto">
+                <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                  {images.map((img, index) => (
+                    <button
+                      key={index}
+                      onClick={() => setCurrentImageIndex(index)}
+                      className={`flex-shrink-0 w-20 h-20 overflow-hidden rounded-sm transition-all ${
+                        currentImageIndex === index
+                          ? "ring-2 ring-primary opacity-100"
+                          : "opacity-50 hover:opacity-100"
+                      }`}
+                    >
+                      <img
+                        src={img}
+                        alt={`Thumbnail ${index + 1}`}
+                        className="w-full h-full object-cover"
+                      />
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Instructions */}
+          <div className="absolute bottom-24 left-1/2 -translate-x-1/2 text-center text-sm text-muted-foreground">
+            <p>Press <kbd className="px-2 py-1 bg-background/50 rounded">ESC</kbd> to exit • Use <kbd className="px-2 py-1 bg-background/50 rounded">←</kbd> <kbd className="px-2 py-1 bg-background/50 rounded">→</kbd> to navigate</p>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
