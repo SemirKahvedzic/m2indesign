@@ -15,6 +15,7 @@ import sarajevo3 from "@/assets/sarajevo-3.png";
 
 export interface Project {
   id: number;
+  slug: string;
   title: string;
   description: string;
   category: string;
@@ -27,6 +28,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
+    slug: "bjelasnica-apartment",
     title: "Bjelašnica Apartment",
     description: "Modern mountain apartment with sophisticated interior design featuring warm wood tones, integrated lighting, and contemporary furnishings.",
     category: "Residential",
@@ -36,6 +38,7 @@ export const projects: Project[] = [
   },
   {
     id: 2,
+    slug: "montessori-igraona",
     title: "Montessori Igraona",
     description: "Imaginative children's educational playroom designed with Montessori principles, featuring whimsical hot air balloon themed wallpaper, child-sized furniture, and carefully curated learning zones that inspire creativity and independent exploration.",
     category: "Commercial",
@@ -45,6 +48,7 @@ export const projects: Project[] = [
   },
   {
     id: 3,
+    slug: "ugostiteljski-objekat",
     title: "Ugostiteljski Objekat",
     description: "Contemporary cafe and restaurant space combining elegant dark accent walls, warm wood elements, and distinctive patterned flooring. The design creates an inviting atmosphere with sophisticated lighting, versatile seating arrangements, and a striking bar area perfect for both casual dining and social gatherings.",
     category: "Hospitality",
@@ -54,6 +58,7 @@ export const projects: Project[] = [
   },
   {
     id: 4,
+    slug: "sarajevo-apartment",
     title: "Sarajevo Apartment",
     description: "Luminous urban apartment showcasing minimalist elegance with a pristine white and light gray palette. Featuring contemporary artwork, sculptural furniture pieces, and floor-to-ceiling windows that flood the space with natural light, creating a serene and sophisticated living environment.",
     category: "Residential",

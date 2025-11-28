@@ -37,7 +37,7 @@ const Projects = () => {
           {filteredProjects.map((project, index) => (
             <FadeInView key={project.id} delay={index * 100}>
               <Link
-                to={`/project/${project.id}`}
+                to={`/project/${project.slug}`}
                 className="group cursor-pointer overflow-hidden rounded-sm block"
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-muted">

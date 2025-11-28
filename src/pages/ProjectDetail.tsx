@@ -4,10 +4,20 @@ import { ArrowLeft, ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react
 import { useState, useEffect } from "react";
 
 const ProjectDetail = () => {
-  const { id } = useParams();
-  const project = projects.find((p) => p.id === Number(id));
+  const { slug } = useParams();
+  const project = projects.find((p) => p.slug === slug);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
+
+  // Set page title
+  useEffect(() => {
+    if (project) {
+      document.title = `Project | ${project.title}`;
+    }
+    return () => {
+      document.title = "m²indesign";
+    };
+  }, [project]);
 
   if (!project) {
     return (
