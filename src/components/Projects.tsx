@@ -1,6 +1,7 @@
 import { projects } from "@/data/projects";
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import DimensionLine from "./DimensionLine";
 
 const Projects = () => {
   const [filter, setFilter] = useState<string>("All");
@@ -10,7 +11,12 @@ const Projects = () => {
     ? projects 
     : projects.filter(p => p.category === filter);
   return (
-    <section id="projects" className="section-padding">
+    <section id="projects" className="relative section-padding">
+      {/* Architectural Dimension Lines */}
+      <DimensionLine orientation="horizontal" position="top" length="40%" label="PORTFOLIO" delay={200} />
+      <DimensionLine orientation="vertical" position="right" length="35%" delay={400} />
+      <DimensionLine orientation="horizontal" position="bottom" length="35%" delay={600} />
+      
       <div className="container-custom">
         <h2 className="text-5xl md:text-6xl font-light text-center mb-8">Projects</h2>
         

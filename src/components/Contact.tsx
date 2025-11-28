@@ -1,8 +1,14 @@
 import { Mail, Phone, MapPin, Instagram, Send, Calendar } from "lucide-react";
+import DimensionLine from "./DimensionLine";
 
 const Contact = () => {
   return (
-    <section id="contact" className="section-padding bg-background">
+    <section id="contact" className="relative section-padding bg-background">
+      {/* Architectural Dimension Lines */}
+      <DimensionLine orientation="horizontal" position="top" length="35%" label="CONTACT" delay={200} />
+      <DimensionLine orientation="vertical" position="left" length="30%" delay={400} />
+      <DimensionLine orientation="vertical" position="right" length="30%" delay={600} />
+      
       <div className="container-custom">
         {/* Header */}
         <div className="text-center mb-8 md:mb-16">
