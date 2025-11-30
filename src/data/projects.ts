@@ -1,17 +1,17 @@
 // Import your project images here
-import bjelasnica1 from "@/assets/bjelasnica/bjelasnica-1.png";
-import bjelasnica2 from "@/assets/bjelasnica/bjelasnica-2.png";
-import bjelasnica3 from "@/assets/bjelasnica/bjelasnica-3.png";
-import bjelasnica4 from "@/assets/bjelasnica/bjelasnica-4.png";
-import montessori1 from "@/assets/montessori/montessori-1.png";
-import montessori2 from "@/assets/montessori/montessori-2.png";
-import montessori3 from "@/assets/montessori/montessori-3.png";
-import ugostiteljski1 from "@/assets/restaurant/ugostiteljski-1.png";
-import ugostiteljski2 from "@/assets/restaurant/ugostiteljski-2.png";
-import ugostiteljski3 from "@/assets/restaurant/ugostiteljski-3.png";
-import sarajevo1 from "@/assets/sarajevo/sarajevo-1.png";
-import sarajevo2 from "@/assets/sarajevo/sarajevo-2.png";
-import sarajevo3 from "@/assets/sarajevo/sarajevo-3.png";
+import bjelasnica1 from "@/assets/bjelasnica-1.png";
+import bjelasnica2 from "@/assets/bjelasnica-2.png";
+import bjelasnica3 from "@/assets/bjelasnica-3.png";
+import bjelasnica4 from "@/assets/bjelasnica-4.png";
+import montessori1 from "@/assets/montessori-1.png";
+import montessori2 from "@/assets/montessori-2.png";
+import montessori3 from "@/assets/montessori-3.png";
+import ugostiteljski1 from "@/assets/ugostiteljski-1.png";
+import ugostiteljski2 from "@/assets/ugostiteljski-2.png";
+import ugostiteljski3 from "@/assets/ugostiteljski-3.png";
+import sarajevo1 from "@/assets/sarajevo-1.png";
+import sarajevo2 from "@/assets/sarajevo-2.png";
+import sarajevo3 from "@/assets/sarajevo-3.png";
 
 export interface Project {
   id: number;
