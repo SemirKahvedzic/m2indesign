@@ -32,6 +32,13 @@ const Navigation = () => {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
+      // Update URL hash for non-home sections
+      if (id === "home") {
+        window.history.pushState(null, "", "/");
+      } else {
+        window.history.pushState(null, "", `#${id}`);
+      }
+      
       element.scrollIntoView({
         behavior: "smooth"
       });
