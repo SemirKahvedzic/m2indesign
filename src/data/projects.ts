@@ -38,8 +38,8 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    slug: "montessori-igraona",
-    title: "Montessori Igraona",
+    slug: "montessori-playroom",
+    title: "Montessori Playroom",
     description: "Imaginative children's educational playroom designed with Montessori principles, featuring whimsical hot air balloon themed wallpaper, child-sized furniture, and carefully curated learning zones that inspire creativity and independent exploration.",
     category: "Commercial",
     image: montessori1,
