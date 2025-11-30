@@ -163,7 +163,7 @@ const ProjectDetail = () => {
               <div className="relative group aspect-[16/10] overflow-hidden rounded-sm bg-muted">
                 <img
                   src={project.image}
-                  alt={project.title}
+                  alt={`${project.title} - ${project.category} interior design project view`}
                   width={1600}
                   height={1000}
                   className="w-full h-full object-cover cursor-pointer"
@@ -196,7 +196,7 @@ const ProjectDetail = () => {
                   >
                     <img
                       src={img}
-                      alt={`Thumbnail ${index + 1}`}
+                      alt={`${project.title} view ${index + 1} of ${images.length}`}
                       width={200}
                       height={200}
                       className="w-full h-full object-cover"
@@ -274,7 +274,7 @@ const ProjectDetail = () => {
                     >
                       <img
                         src={img}
-                        alt={`Thumbnail ${index + 1}`}
+                        alt={`${project.title} view ${index + 1} of ${images.length}`}
                         className="w-full h-full object-cover"
                       />
                     </button>

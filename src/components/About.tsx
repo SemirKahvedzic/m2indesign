@@ -54,7 +54,7 @@ const About = () => {
           <div className="flex justify-center">
             <img
               src={profilePhoto}
-              alt="Interior Architect Portrait"
+              alt="Merima Ćišić - Interior Designer professional portrait"
               width={768}
               height={1024}
               className="w-full max-w-md rounded-sm shadow-lg"

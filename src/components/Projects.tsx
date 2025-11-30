@@ -43,7 +43,7 @@ const Projects = () => {
                 <div className="relative aspect-[4/3] overflow-hidden bg-muted">
                   <img
                     src={project.image}
-                    alt={project.title}
+                    alt={`${project.title} - ${project.category} interior design project`}
                     width={800}
                     height={600}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
