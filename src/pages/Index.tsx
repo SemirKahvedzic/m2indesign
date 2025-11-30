@@ -21,6 +21,8 @@ const Index = () => {
           const element = document.getElementById(hash);
           if (element) {
             element.scrollIntoView({ behavior: "smooth" });
+            // Clear hash from URL after scrolling
+            window.history.replaceState(null, "", "/");
           }
         }, 100);
       }
