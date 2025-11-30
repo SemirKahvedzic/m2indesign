@@ -48,8 +48,8 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    slug: "ugostiteljski-objekat",
-    title: "Ugostiteljski Objekat",
+    slug: "restaurant",
+    title: "Restaurant",
     description: "Contemporary cafe and restaurant space combining elegant dark accent walls, warm wood elements, and distinctive patterned flooring. The design creates an inviting atmosphere with sophisticated lighting, versatile seating arrangements, and a striking bar area perfect for both casual dining and social gatherings.",
     category: "Hospitality",
     image: ugostiteljski1,
