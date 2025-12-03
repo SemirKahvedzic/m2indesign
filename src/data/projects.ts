@@ -66,6 +66,13 @@ import apartment1 from "@/assets/apartment-1.jpg";
 import apartment2 from "@/assets/apartment-2.jpg";
 import apartment3 from "@/assets/apartment-3.jpg";
 import apartment4 from "@/assets/apartment-4.jpg";
+import cafe1_1 from "@/assets/cafe1-1.jpg";
+import cafe1_2 from "@/assets/cafe1-2.jpg";
+import cafe1_3 from "@/assets/cafe1-3.jpg";
+import cafe1_4 from "@/assets/cafe1-4.jpg";
+import cafe1_5 from "@/assets/cafe1-5.jpg";
+import cafe1_6 from "@/assets/cafe1-6.jpg";
+import cafe1_7 from "@/assets/cafe1-7.jpg";
 
 export interface Project {
   id: number;
@@ -148,6 +155,16 @@ export const projects: Project[] = [
     category: "Residential",
     image: apartment1,
     images: [apartment1, apartment2, apartment3, apartment4],
+    featured: true,
+  },
+  {
+    id: 8,
+    slug: "cafe-1",
+    title: "Cafe 1",
+    description: "Contemporary cafe space featuring warm ambient lighting, textured wall treatments, and a blend of modern and rustic design elements. The interior showcases cozy seating arrangements, industrial-inspired fixtures, and a welcoming atmosphere perfect for coffee enthusiasts and social gatherings.",
+    category: "Hospitality",
+    image: cafe1_1,
+    images: [cafe1_1, cafe1_2, cafe1_3, cafe1_4, cafe1_5, cafe1_6, cafe1_7],
     featured: true,
   },
 ];
