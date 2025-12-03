@@ -21,6 +21,10 @@ import montessori7 from "@/assets/montessori-7.jpg";
 import montessori8 from "@/assets/montessori-8.jpg";
 import montessori9 from "@/assets/montessori-9.jpg";
 import montessori10 from "@/assets/montessori-10.jpg";
+import montessori11 from "@/assets/montessori-11.jpg";
+import montessori12 from "@/assets/montessori-12.jpg";
+import montessori13 from "@/assets/montessori-13.jpg";
+import montessori14 from "@/assets/montessori-14.jpg";
 import ugostiteljski1 from "@/assets/ugostiteljski-1.png";
 import ugostiteljski2 from "@/assets/ugostiteljski-2.png";
 import ugostiteljski3 from "@/assets/ugostiteljski-3.png";
@@ -58,7 +62,7 @@ export const projects: Project[] = [
     description: "Imaginative children's educational playroom designed with Montessori principles, featuring whimsical hot air balloon themed wallpaper, child-sized furniture, and carefully curated learning zones that inspire creativity and independent exploration.",
     category: "Commercial",
     image: montessori1,
-    images: [montessori1, montessori2, montessori3, montessori4, montessori5, montessori6, montessori7, montessori8, montessori9, montessori10],
+    images: [montessori1, montessori2, montessori3, montessori4, montessori5, montessori6, montessori7, montessori8, montessori9, montessori10, montessori11, montessori12, montessori13, montessori14],
     featured: true,
   },
   {
