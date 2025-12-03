@@ -25,9 +25,14 @@ import montessori11 from "@/assets/montessori-11.jpg";
 import montessori12 from "@/assets/montessori-12.jpg";
 import montessori13 from "@/assets/montessori-13.jpg";
 import montessori14 from "@/assets/montessori-14.jpg";
-import ugostiteljski1 from "@/assets/ugostiteljski-1.png";
-import ugostiteljski2 from "@/assets/ugostiteljski-2.png";
-import ugostiteljski3 from "@/assets/ugostiteljski-3.png";
+import restaurant1 from "@/assets/restaurant-1.jpg";
+import restaurant2 from "@/assets/restaurant-2.jpg";
+import restaurant3 from "@/assets/restaurant-3.jpg";
+import restaurant4 from "@/assets/restaurant-4.jpg";
+import restaurant5 from "@/assets/restaurant-5.jpg";
+import restaurant6 from "@/assets/restaurant-6.jpg";
+import restaurant7 from "@/assets/restaurant-7.jpg";
+import restaurant8 from "@/assets/restaurant-8.jpg";
 import sarajevo1 from "@/assets/sarajevo-1.png";
 import sarajevo2 from "@/assets/sarajevo-2.png";
 import sarajevo3 from "@/assets/sarajevo-3.png";
@@ -71,8 +76,8 @@ export const projects: Project[] = [
     title: "Restaurant",
     description: "Contemporary cafe and restaurant space combining elegant dark accent walls, warm wood elements, and distinctive patterned flooring. The design creates an inviting atmosphere with sophisticated lighting, versatile seating arrangements, and a striking bar area perfect for both casual dining and social gatherings.",
     category: "Hospitality",
-    image: ugostiteljski1,
-    images: [ugostiteljski1, ugostiteljski2, ugostiteljski3],
+    image: restaurant1,
+    images: [restaurant1, restaurant2, restaurant3, restaurant4, restaurant5, restaurant6, restaurant7, restaurant8],
     featured: true,
   },
   {
