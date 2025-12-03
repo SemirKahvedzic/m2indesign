@@ -62,6 +62,10 @@ import trebevic3 from "@/assets/trebevic-3.png";
 import trebevic4 from "@/assets/trebevic-4.png";
 import trebevic5 from "@/assets/trebevic-5.png";
 import trebevic6 from "@/assets/trebevic-6.png";
+import apartment1 from "@/assets/apartment-1.jpg";
+import apartment2 from "@/assets/apartment-2.jpg";
+import apartment3 from "@/assets/apartment-3.jpg";
+import apartment4 from "@/assets/apartment-4.jpg";
 
 export interface Project {
   id: number;
@@ -134,6 +138,16 @@ export const projects: Project[] = [
     category: "Residential",
     image: trebevic1,
     images: [trebevic1, trebevic2, trebevic3, trebevic4, trebevic5, trebevic6],
+    featured: true,
+  },
+  {
+    id: 7,
+    slug: "apartment",
+    title: "Apartment",
+    description: "Bright and airy modern apartment featuring an open-plan layout with elegant cream-toned furnishings, custom built-in shelving, and a sophisticated kitchen with warm wood accents. Floor-to-ceiling windows fill the space with natural light while contemporary artwork adds visual interest.",
+    category: "Residential",
+    image: apartment1,
+    images: [apartment1, apartment2, apartment3, apartment4],
     featured: true,
   },
 ];
