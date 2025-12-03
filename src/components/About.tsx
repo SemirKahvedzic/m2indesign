@@ -1,4 +1,4 @@
-import profilePhoto from "@/assets/profile.png";
+import profilePhoto from "@/assets/profile.jpg";
 import { GraduationCap, Briefcase } from "lucide-react";
 
 const About = () => {
