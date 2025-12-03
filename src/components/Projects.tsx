@@ -7,9 +7,10 @@ const Projects = () => {
   const [filter, setFilter] = useState<string>("All");
   const categories = ["All", ...Array.from(new Set(projects.map(p => p.category)))];
   
-  const filteredProjects = filter === "All" 
+  const filteredProjects = (filter === "All" 
     ? projects 
-    : projects.filter(p => p.category === filter);
+    : projects.filter(p => p.category === filter)
+  ).sort((a, b) => a.title.localeCompare(b.title));
   return (
     <section id="projects" className="relative section-padding">
       <div className="container-custom">
