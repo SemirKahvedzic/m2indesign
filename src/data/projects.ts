@@ -49,6 +49,13 @@ import sarajevo2 from "@/assets/sarajevo-2.jpg";
 import sarajevo3 from "@/assets/sarajevo-3.jpg";
 import sarajevo4 from "@/assets/sarajevo-4.jpg";
 import sarajevo5 from "@/assets/sarajevo-5.jpg";
+import bedroom1 from "@/assets/bedroom-1.jpg";
+import bedroom2 from "@/assets/bedroom-2.jpg";
+import bedroom3 from "@/assets/bedroom-3.jpg";
+import bedroom4 from "@/assets/bedroom-4.jpg";
+import bedroom5 from "@/assets/bedroom-5.jpg";
+import bedroom6 from "@/assets/bedroom-6.jpg";
+import bedroom7 from "@/assets/bedroom-7.jpg";
 
 export interface Project {
   id: number;
@@ -101,6 +108,16 @@ export const projects: Project[] = [
     category: "Residential",
     image: sarajevo1,
     images: [sarajevo1, sarajevo2, sarajevo3, sarajevo4, sarajevo5],
+    featured: true,
+  },
+  {
+    id: 5,
+    slug: "bedroom",
+    title: "Bedroom",
+    description: "Serene bedroom retreat featuring a harmonious blend of soft textures, warm lighting, and thoughtful spatial arrangement. The design emphasizes comfort and tranquility with carefully curated furnishings and a calming color palette that promotes rest and relaxation.",
+    category: "Residential",
+    image: bedroom1,
+    images: [bedroom1, bedroom2, bedroom3, bedroom4, bedroom5, bedroom6, bedroom7],
     featured: true,
   },
 ];
