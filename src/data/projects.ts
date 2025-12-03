@@ -44,9 +44,11 @@ import restaurant16 from "@/assets/restaurant-16.jpg";
 import restaurant17 from "@/assets/restaurant-17.jpg";
 import restaurant18 from "@/assets/restaurant-18.jpg";
 import restaurant19 from "@/assets/restaurant-19.jpg";
-import sarajevo1 from "@/assets/sarajevo-1.png";
-import sarajevo2 from "@/assets/sarajevo-2.png";
-import sarajevo3 from "@/assets/sarajevo-3.png";
+import sarajevo1 from "@/assets/sarajevo-1.jpg";
+import sarajevo2 from "@/assets/sarajevo-2.jpg";
+import sarajevo3 from "@/assets/sarajevo-3.jpg";
+import sarajevo4 from "@/assets/sarajevo-4.jpg";
+import sarajevo5 from "@/assets/sarajevo-5.jpg";
 
 export interface Project {
   id: number;
@@ -98,7 +100,7 @@ export const projects: Project[] = [
     description: "Luminous urban apartment showcasing minimalist elegance with a pristine white and light gray palette. Featuring contemporary artwork, sculptural furniture pieces, and floor-to-ceiling windows that flood the space with natural light, creating a serene and sophisticated living environment.",
     category: "Residential",
     image: sarajevo1,
-    images: [sarajevo1, sarajevo2, sarajevo3],
+    images: [sarajevo1, sarajevo2, sarajevo3, sarajevo4, sarajevo5],
     featured: true,
   },
 ];
