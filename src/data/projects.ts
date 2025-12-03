@@ -73,6 +73,13 @@ import cafe1_4 from "@/assets/cafe1-4.jpg";
 import cafe1_5 from "@/assets/cafe1-5.jpg";
 import cafe1_6 from "@/assets/cafe1-6.jpg";
 import cafe1_7 from "@/assets/cafe1-7.jpg";
+import cafe2_1 from "@/assets/cafe2-1.jpg";
+import cafe2_2 from "@/assets/cafe2-2.jpg";
+import cafe2_3 from "@/assets/cafe2-3.jpg";
+import cafe2_4 from "@/assets/cafe2-4.jpg";
+import cafe2_5 from "@/assets/cafe2-5.jpg";
+import cafe2_6 from "@/assets/cafe2-6.jpg";
+import cafe2_7 from "@/assets/cafe2-7.jpg";
 
 export interface Project {
   id: number;
@@ -165,6 +172,16 @@ export const projects: Project[] = [
     category: "Hospitality",
     image: cafe1_1,
     images: [cafe1_1, cafe1_2, cafe1_3, cafe1_4, cafe1_5, cafe1_6, cafe1_7],
+    featured: true,
+  },
+  {
+    id: 9,
+    slug: "cafe-2",
+    title: "Cafe 2",
+    description: "Elegant coffee house featuring distinctive arched wall niches with textured plaster finishes, luxurious teal velvet seating, and warm natural wood tables. The sophisticated design combines brass accent strips, lush greenery, and ambient cove lighting to create an inviting atmosphere for relaxation and conversation.",
+    category: "Hospitality",
+    image: cafe2_1,
+    images: [cafe2_1, cafe2_2, cafe2_3, cafe2_4, cafe2_5, cafe2_6, cafe2_7],
     featured: true,
   },
 ];
