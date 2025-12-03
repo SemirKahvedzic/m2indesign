@@ -1,8 +1,14 @@
 // Import your project images here
-import bjelasnica1 from "@/assets/bjelasnica-1.png";
-import bjelasnica2 from "@/assets/bjelasnica-2.png";
-import bjelasnica3 from "@/assets/bjelasnica-3.png";
-import bjelasnica4 from "@/assets/bjelasnica-4.png";
+import bjelasnica1 from "@/assets/bjelasnica-1.jpg";
+import bjelasnica2 from "@/assets/bjelasnica-2.jpg";
+import bjelasnica3 from "@/assets/bjelasnica-3.jpg";
+import bjelasnica4 from "@/assets/bjelasnica-4.jpg";
+import bjelasnica5 from "@/assets/bjelasnica-5.jpg";
+import bjelasnica6 from "@/assets/bjelasnica-6.jpg";
+import bjelasnica7 from "@/assets/bjelasnica-7.jpg";
+import bjelasnica8 from "@/assets/bjelasnica-8.jpg";
+import bjelasnica9 from "@/assets/bjelasnica-9.jpg";
+import bjelasnica10 from "@/assets/bjelasnica-10.jpg";
 import montessori1 from "@/assets/montessori-1.png";
 import montessori2 from "@/assets/montessori-2.png";
 import montessori3 from "@/assets/montessori-3.png";
@@ -33,7 +39,7 @@ export const projects: Project[] = [
     description: "Modern mountain apartment with sophisticated interior design featuring warm wood tones, integrated lighting, and contemporary furnishings.",
     category: "Residential",
     image: bjelasnica1,
-    images: [bjelasnica1, bjelasnica2, bjelasnica3, bjelasnica4],
+    images: [bjelasnica1, bjelasnica2, bjelasnica3, bjelasnica4, bjelasnica5, bjelasnica6, bjelasnica7, bjelasnica8, bjelasnica9, bjelasnica10],
     featured: true,
   },
   {
