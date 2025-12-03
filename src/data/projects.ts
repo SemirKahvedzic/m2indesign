@@ -56,6 +56,12 @@ import bedroom4 from "@/assets/bedroom-4.jpg";
 import bedroom5 from "@/assets/bedroom-5.jpg";
 import bedroom6 from "@/assets/bedroom-6.jpg";
 import bedroom7 from "@/assets/bedroom-7.jpg";
+import trebevic1 from "@/assets/trebevic-1.png";
+import trebevic2 from "@/assets/trebevic-2.png";
+import trebevic3 from "@/assets/trebevic-3.png";
+import trebevic4 from "@/assets/trebevic-4.png";
+import trebevic5 from "@/assets/trebevic-5.png";
+import trebevic6 from "@/assets/trebevic-6.png";
 
 export interface Project {
   id: number;
@@ -118,6 +124,16 @@ export const projects: Project[] = [
     category: "Residential",
     image: bedroom1,
     images: [bedroom1, bedroom2, bedroom3, bedroom4, bedroom5, bedroom6, bedroom7],
+    featured: true,
+  },
+  {
+    id: 6,
+    slug: "trebevic-apartment",
+    title: "Trebević Apartment",
+    description: "Stunning duplex apartment near Trebević mountain featuring an open-plan living space with dramatic floor-to-ceiling windows, a striking floating staircase with wooden treads, and a cozy fireplace. The design harmoniously blends natural wood elements, modern furnishings, and panoramic mountain views.",
+    category: "Residential",
+    image: trebevic1,
+    images: [trebevic1, trebevic2, trebevic3, trebevic4, trebevic5, trebevic6],
     featured: true,
   },
 ];
