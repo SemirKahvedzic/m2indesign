@@ -40,6 +40,10 @@ import restaurant12 from "@/assets/restaurant-12.jpg";
 import restaurant13 from "@/assets/restaurant-13.jpg";
 import restaurant14 from "@/assets/restaurant-14.jpg";
 import restaurant15 from "@/assets/restaurant-15.jpg";
+import restaurant16 from "@/assets/restaurant-16.jpg";
+import restaurant17 from "@/assets/restaurant-17.jpg";
+import restaurant18 from "@/assets/restaurant-18.jpg";
+import restaurant19 from "@/assets/restaurant-19.jpg";
 import sarajevo1 from "@/assets/sarajevo-1.png";
 import sarajevo2 from "@/assets/sarajevo-2.png";
 import sarajevo3 from "@/assets/sarajevo-3.png";
@@ -84,7 +88,7 @@ export const projects: Project[] = [
     description: "Contemporary cafe and restaurant space combining elegant dark accent walls, warm wood elements, and distinctive patterned flooring. The design creates an inviting atmosphere with sophisticated lighting, versatile seating arrangements, and a striking bar area perfect for both casual dining and social gatherings.",
     category: "Hospitality",
     image: restaurant1,
-    images: [restaurant1, restaurant2, restaurant3, restaurant4, restaurant5, restaurant6, restaurant7, restaurant8, restaurant9, restaurant10, restaurant11, restaurant12, restaurant13, restaurant14, restaurant15],
+    images: [restaurant1, restaurant2, restaurant3, restaurant4, restaurant5, restaurant6, restaurant7, restaurant8, restaurant9, restaurant10, restaurant11, restaurant12, restaurant13, restaurant14, restaurant15, restaurant16, restaurant17, restaurant18, restaurant19],
     featured: true,
   },
   {
