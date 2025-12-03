@@ -13,7 +13,10 @@ const ProjectDetail = () => {
   const siteUrl = "https://m2indesign.com";
   const pageUrl = `${siteUrl}/project/${slug}`;
   const pageTitle = project ? `${project.title} | m²indesign` : "Project | m²indesign";
-  const pageDescription = project?.description || "Interior design project by Merima Ćišić";
+  const fullDescription = project?.description || "Interior design project by Merima Ćišić";
+  const pageDescription = fullDescription.length > 150 
+    ? fullDescription.substring(0, 147) + "..." 
+    : fullDescription;
   const ogImage = project?.image || "";
 
   if (!project) {
