@@ -1,4 +1,5 @@
 import { useParams, Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { projects } from "@/data/projects";
 import { ArrowLeft, ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
 import { useState, useEffect } from "react";
@@ -9,15 +10,11 @@ const ProjectDetail = () => {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
 
-  // Set page title
-  useEffect(() => {
-    if (project) {
-      document.title = `Project | ${project.title}`;
-    }
-    return () => {
-      document.title = "m²indesign";
-    };
-  }, [project]);
+  const siteUrl = "https://m2indesign.com";
+  const pageUrl = `${siteUrl}/project/${slug}`;
+  const pageTitle = project ? `${project.title} | m²indesign` : "Project | m²indesign";
+  const pageDescription = project?.description || "Interior design project by Merima Ćišić";
+  const ogImage = project?.image || "";
 
   if (!project) {
     return (
@@ -65,9 +62,34 @@ const ProjectDetail = () => {
   }, [isFullscreen]);
 
   return (
-    <div className="min-h-screen bg-background">
-      {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm shadow-sm">
+    <>
+      <Helmet>
+        <title>{pageTitle}</title>
+        <meta name="description" content={pageDescription} />
+        <link rel="canonical" href={pageUrl} />
+        
+        {/* Open Graph / Facebook */}
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content={pageUrl} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={pageDescription} />
+        <meta property="og:image" content={ogImage} />
+        <meta property="og:site_name" content="m²indesign" />
+        
+        {/* Twitter */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content={pageUrl} />
+        <meta name="twitter:title" content={pageTitle} />
+        <meta name="twitter:description" content={pageDescription} />
+        <meta name="twitter:image" content={ogImage} />
+        
+        {/* Additional SEO */}
+        <meta name="author" content="Merima Ćišić" />
+        <meta name="keywords" content={`interior design, ${project.category.toLowerCase()}, ${project.title}, architecture, Sarajevo, Bosnia`} />
+      </Helmet>
+      <div className="min-h-screen bg-background">
+        {/* Navigation */}
+        <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm shadow-sm">
         <div className="container-custom px-6 md:px-12 lg:px-24">
           <div className="flex items-center justify-between h-20">
             <Link
@@ -285,7 +307,8 @@ const ProjectDetail = () => {
           )}
         </div>
       )}
-    </div>
+      </div>
+    </>
   );
 };
 
