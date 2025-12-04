@@ -5,9 +5,7 @@ const Contact = () => {
         {/* Header */}
         <div className="text-center mb-8 md:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light mb-4 md:mb-6">Get In Touch</h2>
-          <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
-            Ready to transform your space? Let&apos;s discuss how my interior architecture expertise can bring your vision to life.
-          </p>
+          <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto px-4">Ready to transform your space? Let's discuss how my interior design expertise can bring your vision to life.</p>
         </div>
 
         {/* Two Column Cards */}
@@ -55,12 +53,7 @@ const Contact = () => {
           <div className="bg-card text-card-foreground p-6 sm:p-8 md:p-10 rounded-sm border border-border">
             <h3 className="text-2xl sm:text-3xl font-light mb-4 md:mb-6">Let&apos;s Connect</h3>
             
-            <p className="text-sm md:text-base text-muted-foreground leading-relaxed mb-6 md:mb-8">
-              As an interior architect specializing in residential and commercial spaces, 
-              I bring creative vision and practical expertise to every project. Whether you&apos;re 
-              planning a complete renovation or seeking design consultation, I&apos;m here to help 
-              create spaces that inspire.
-            </p>
+            <p className="text-sm md:text-base text-muted-foreground leading-relaxed mb-6 md:mb-8">As an interior designer specializing in residential and commercial spaces, I bring creative vision and practical expertise to every project. Whether you're planning a complete renovation or seeking design consultation, I'm here to help create spaces that inspire.</p>
 
             <div className="space-y-3 md:space-y-4">
               <a href="mailto:cisicmerima98@gmail.com" className="flex items-center justify-center gap-2 md:gap-3 w-full py-2.5 md:py-3 px-4 md:px-6 bg-primary text-primary-foreground rounded-sm hover:opacity-90 transition-opacity text-sm md:text-base">
@@ -83,12 +76,7 @@ const Contact = () => {
         {/* Bottom Info Section */}
         <div className="bg-card text-card-foreground p-6 sm:p-8 md:p-10 rounded-sm border border-border text-center">
           <h3 className="text-xl sm:text-2xl font-light mb-3 md:mb-4">Creating Timeless Interiors</h3>
-          <p className="text-sm md:text-base text-muted-foreground leading-relaxed max-w-4xl mx-auto">
-            With extensive experience in interior architecture and space planning, I specialize in 
-            creating functional, beautiful environments that reflect your unique style. From initial 
-            concept through final implementation, every project receives meticulous attention to detail, 
-            ensuring spaces that enhance daily living and stand the test of time.
-          </p>
+          <p className="text-sm md:text-base text-muted-foreground leading-relaxed max-w-4xl mx-auto">With extensive experience in interior design and space planning, I specialize in creating functional, beautiful environments that reflect your unique style. From initial concept through final implementation, every project receives meticulous attention to detail, ensuring spaces that enhance daily living and stand the test of time.</p>
         </div>
       </div>
     </section>;
