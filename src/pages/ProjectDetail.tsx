@@ -150,6 +150,7 @@ const ProjectDetail = () => {
                     alt={`${project.title} - Image ${currentImageIndex + 1}`}
                     width={1600}
                     height={1000}
+                    loading="lazy"
                     className="w-full h-full object-cover cursor-pointer"
                     onClick={toggleFullscreen}
                   />
@@ -196,6 +197,7 @@ const ProjectDetail = () => {
                   alt={`${project.title} - ${project.category} interior design project view`}
                   width={1600}
                   height={1000}
+                  loading="lazy"
                   className="w-full h-full object-cover cursor-pointer"
                   onClick={toggleFullscreen}
                 />
@@ -229,6 +231,7 @@ const ProjectDetail = () => {
                       alt={`${project.title} view ${index + 1} of ${images.length}`}
                       width={200}
                       height={200}
+                      loading="lazy"
                       className="w-full h-full object-cover"
                     />
                   </button>
@@ -305,6 +308,7 @@ const ProjectDetail = () => {
                       <img
                         src={img}
                         alt={`${project.title} view ${index + 1} of ${images.length}`}
+                        loading="lazy"
                         className="w-full h-full object-cover"
                       />
                     </button>

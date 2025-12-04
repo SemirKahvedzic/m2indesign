@@ -37,7 +37,7 @@ const About = () => {
             </p>
           </div>
           <div className="flex justify-center">
-            <img src={profilePhoto} alt="Merima Ćišić - Interior Designer professional portrait" width={768} height={1024} className="w-full max-w-md rounded-sm shadow-lg" />
+            <img src={profilePhoto} alt="Merima Ćišić - Interior Designer professional portrait" width={768} height={1024} loading="lazy" className="w-full max-w-md rounded-sm shadow-lg" />
           </div>
         </div>
 
