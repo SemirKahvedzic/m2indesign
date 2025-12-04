@@ -45,6 +45,19 @@ const About = () => {
         <div className="grid md:grid-cols-2 gap-12">
           {/* Experience */}
           <div>
+            {/* Open for Opportunities Badge */}
+            <div className="mb-6">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full">
+                <span className="relative flex h-3 w-3">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+                </span>
+                <span className="text-sm font-medium text-emerald-600 dark:text-emerald-400 tracking-wide">
+                  Open for Opportunities
+                </span>
+              </div>
+            </div>
+
             <div className="flex items-center gap-3 mb-8">
               <Briefcase className="w-6 h-6 text-primary" />
               <h3 className="text-3xl font-light">Experience</h3>
