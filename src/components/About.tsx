@@ -49,7 +49,7 @@ const About = () => {
               <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.8)]"></span>
             </span>
             <span className="text-sm font-medium text-emerald-600 dark:text-emerald-400 tracking-wide">
-              Open for Opportunities
+              Currently Available
             </span>
           </div>
         </div>
