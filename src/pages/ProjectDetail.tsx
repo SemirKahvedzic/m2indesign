@@ -46,6 +46,11 @@ const ProjectDetail = () => {
     setIsFullscreen(!isFullscreen);
   };
 
+  // Scroll to top on page load
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [slug]);
+
   // Handle keyboard navigation in fullscreen
   useEffect(() => {
     if (!isFullscreen) return;
