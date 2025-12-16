@@ -1,3 +1,6 @@
+# robots.txt for m²indesign - Interior Design Portfolio
+# https://m2indesign.com
+
 User-agent: Googlebot
 Allow: /
 
@@ -12,3 +15,9 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+# Sitemap location
+Sitemap: https://m2indesign.com/sitemap.xml
+
+# Crawl-delay for polite crawling (optional, not all bots honor this)
+Crawl-delay: 1
