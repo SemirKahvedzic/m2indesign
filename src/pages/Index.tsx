@@ -48,7 +48,7 @@ const Index = () => {
         <title>m²indesign | Interior Design & Architecture | Sarajevo, Bosnia</title>
         <meta 
           name="description" 
-          content="Professional interior design services in Sarajevo, Bosnia by Merima Ćišić. Specializing in residential apartments, commercial hospitality spaces, restaurants, cafes, and Montessori playrooms. Expert space planning, modern design solutions, and timeless interiors." 
+          content="Professional interior design in Sarajevo by Merima Ćišić. Residential apartments, restaurants, cafes, and commercial spaces. Expert space planning since 2021." 
         />
         <meta 
           name="keywords" 
