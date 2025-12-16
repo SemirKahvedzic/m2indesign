@@ -5,7 +5,7 @@ const Hero = () => {
   const [showCursor, setShowCursor] = useState(true);
   const [showSubtitle, setShowSubtitle] = useState(false);
   const [videoLoaded, setVideoLoaded] = useState(false);
-  const fullText = "INTERIOR DESIGN";
+  const fullText = "INTERIOR DESIGN SARAJEVO";
 
   useEffect(() => {
     let currentIndex = 0;
