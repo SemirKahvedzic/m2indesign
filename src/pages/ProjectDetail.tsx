@@ -12,10 +12,10 @@ const ProjectDetail = () => {
 
   const siteUrl = "https://m2indesign.com";
   const pageUrl = `${siteUrl}/project/${slug}`;
-  const pageTitle = project ? `${project.title} | Projects m²indesign` : "Project | m²indesign";
+  const pageTitle = project ? `${project.title} | ${project.category} Interior Design | m²indesign` : "Project | m²indesign";
   const fullDescription = project?.description || "Interior design project by Merima Ćišić";
-  const pageDescription = fullDescription.length > 150 
-    ? fullDescription.substring(0, 147) + "..." 
+  const pageDescription = fullDescription.length > 155 
+    ? fullDescription.substring(0, 152) + "..." 
     : fullDescription;
   const ogImage = project?.image || "";
 
@@ -33,6 +33,14 @@ const ProjectDetail = () => {
   }
 
   const images = project.images || [project.image];
+  const imageAlts = project.imageAlts || [];
+
+  const getImageAlt = (index: number) => {
+    if (imageAlts[index]) {
+      return imageAlts[index];
+    }
+    return `${project.title} - ${project.category} interior design project view ${index + 1} by Merima Ćišić in Sarajevo`;
+  };
 
   const nextImage = () => {
     setCurrentImageIndex((prev) => (prev + 1) % images.length);
@@ -93,7 +101,7 @@ const ProjectDetail = () => {
         
         {/* Additional SEO */}
         <meta name="author" content="Merima Ćišić" />
-        <meta name="keywords" content={`interior design, ${project.category.toLowerCase()}, ${project.title}, architecture, Sarajevo, Bosnia`} />
+        <meta name="keywords" content={`interior design, ${project.category.toLowerCase()} design, ${project.title}, interior architecture, Sarajevo, Bosnia, space planning, modern interiors`} />
       </Helmet>
       <div className="min-h-screen bg-background">
         {/* Navigation */}
@@ -119,10 +127,10 @@ const ProjectDetail = () => {
       </nav>
 
       {/* Content */}
-      <div className="pt-32 pb-20 section-padding">
-        <div className="container-custom">
+      <main className="pt-32 pb-20 section-padding">
+        <article className="container-custom">
           {/* Project Header */}
-          <div className="mb-12">
+          <header className="mb-12">
             <div className="flex items-center gap-3 mb-4">
               <span className="text-sm tracking-wide text-muted-foreground">
                 {project.category}
@@ -137,17 +145,17 @@ const ProjectDetail = () => {
             <p className="text-xl text-muted-foreground max-w-3xl leading-relaxed">
               {project.description}
             </p>
-          </div>
+          </header>
 
           {/* Image Gallery */}
-          <div className="space-y-8">
+          <section className="space-y-8" aria-label="Project image gallery">
             {/* Main Image with Navigation */}
             {images.length > 1 ? (
               <div className="relative group">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-sm bg-muted">
+                <figure className="relative aspect-[16/10] overflow-hidden rounded-sm bg-muted">
                   <img
                     src={images[currentImageIndex]}
-                    alt={`${project.title} - Image ${currentImageIndex + 1}`}
+                    alt={getImageAlt(currentImageIndex)}
                     width={1600}
                     height={1000}
                     loading="lazy"
@@ -163,7 +171,7 @@ const ProjectDetail = () => {
                   >
                     <Maximize2 className="w-5 h-5" />
                   </button>
-                </div>
+                </figure>
 
                 {/* Navigation Arrows */}
                 {images.length > 1 && (
@@ -191,10 +199,10 @@ const ProjectDetail = () => {
                 </div>
               </div>
             ) : (
-              <div className="relative group aspect-[16/10] overflow-hidden rounded-sm bg-muted">
+              <figure className="relative group aspect-[16/10] overflow-hidden rounded-sm bg-muted">
                 <img
                   src={project.image}
-                  alt={`${project.title} - ${project.category} interior design project view`}
+                  alt={getImageAlt(0)}
                   width={1600}
                   height={1000}
                   loading="lazy"
@@ -210,12 +218,12 @@ const ProjectDetail = () => {
                 >
                   <Maximize2 className="w-5 h-5" />
                 </button>
-              </div>
+              </figure>
             )}
 
             {/* Thumbnail Navigation */}
             {images.length > 1 && (
-              <div className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4">
+              <nav className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4" aria-label="Image thumbnails">
                 {images.map((img, index) => (
                   <button
                     key={index}
@@ -225,10 +233,12 @@ const ProjectDetail = () => {
                         ? "ring-2 ring-primary opacity-100"
                         : "opacity-60 hover:opacity-100"
                     }`}
+                    aria-label={`View image ${index + 1} of ${images.length}`}
+                    aria-current={currentImageIndex === index ? "true" : "false"}
                   >
                     <img
                       src={img}
-                      alt={`${project.title} view ${index + 1} of ${images.length}`}
+                      alt={`${project.title} thumbnail ${index + 1}`}
                       width={200}
                       height={200}
                       loading="lazy"
@@ -236,15 +246,15 @@ const ProjectDetail = () => {
                     />
                   </button>
                 ))}
-              </div>
+              </nav>
             )}
-          </div>
-        </div>
-      </div>
+          </section>
+        </article>
+      </main>
 
       {/* Fullscreen Modal */}
       {isFullscreen && (
-        <div className="fixed inset-0 z-[100] bg-background/98 backdrop-blur-sm animate-fade-in">
+        <div className="fixed inset-0 z-[100] bg-background/98 backdrop-blur-sm animate-fade-in" role="dialog" aria-modal="true" aria-label="Fullscreen image viewer">
           {/* Close Button */}
           <button
             onClick={toggleFullscreen}
@@ -265,7 +275,7 @@ const ProjectDetail = () => {
           <div className="relative w-full h-full flex items-center justify-center p-4 md:p-8">
             <img
               src={images[currentImageIndex]}
-              alt={`${project.title} - Image ${currentImageIndex + 1}`}
+              alt={getImageAlt(currentImageIndex)}
               className="max-w-full max-h-full object-contain"
             />
 
@@ -292,7 +302,7 @@ const ProjectDetail = () => {
 
           {/* Thumbnail Navigation */}
           {images.length > 1 && (
-            <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background/95 to-transparent">
+            <nav className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background/95 to-transparent" aria-label="Fullscreen thumbnails">
               <div className="container-custom max-w-5xl mx-auto">
                 <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
                   {images.map((img, index) => (
@@ -304,10 +314,11 @@ const ProjectDetail = () => {
                           ? "ring-2 ring-primary opacity-100"
                           : "opacity-50 hover:opacity-100"
                       }`}
+                      aria-label={`View image ${index + 1}`}
                     >
                       <img
                         src={img}
-                        alt={`${project.title} view ${index + 1} of ${images.length}`}
+                        alt={`${project.title} thumbnail ${index + 1}`}
                         loading="lazy"
                         className="w-full h-full object-cover"
                       />
@@ -315,7 +326,7 @@ const ProjectDetail = () => {
                   ))}
                 </div>
               </div>
-            </div>
+            </nav>
           )}
         </div>
       )}

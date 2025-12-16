@@ -24,7 +24,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center section-padding overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center justify-center section-padding overflow-hidden" aria-label="Hero section">
       {/* Video Background */}
       <div className={`absolute inset-0 w-full h-full overflow-hidden transition-opacity duration-1000 ${videoLoaded ? 'opacity-100' : 'opacity-0'}`}>
         <video
@@ -34,6 +34,7 @@ const Hero = () => {
           playsInline
           onLoadedData={() => setVideoLoaded(true)}
           className="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover"
+          aria-hidden="true"
         >
           <source src="/hero-video.mp4" type="video/mp4" />
         </video>
@@ -42,7 +43,7 @@ const Hero = () => {
       </div>
 
       {/* Architectural Grid Background */}
-      <div className="absolute inset-0 opacity-[0.08] pointer-events-none z-10">
+      <div className="absolute inset-0 opacity-[0.08] pointer-events-none z-10" aria-hidden="true">
         {/* Main Grid */}
         <div 
           className="absolute inset-0" 
@@ -98,12 +99,18 @@ const Hero = () => {
         <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-light tracking-tight mb-6 min-h-[1.2em] break-words">
           {displayedText}
           {showCursor && (
-            <span className="inline-block w-1 h-[0.9em] bg-foreground ml-2 animate-pulse" />
+            <span className="inline-block w-1 h-[0.9em] bg-foreground ml-2 animate-pulse" aria-hidden="true" />
           )}
         </h1>
         <p className={`text-lg sm:text-xl md:text-2xl text-muted-foreground font-light tracking-wide transition-opacity duration-700 ${showSubtitle ? 'opacity-100' : 'opacity-0'}`}>
-          Creating beautiful and functional spaces
+          Professional Interior Design & Architecture in Sarajevo, Bosnia
         </p>
+        {/* SEO-friendly hidden text for search engines */}
+        <span className="sr-only">
+          m²indesign offers professional interior design services in Sarajevo, Bosnia and Herzegovina. 
+          Specializing in residential apartments, commercial hospitality spaces, restaurants, cafes, 
+          and Montessori playrooms. Expert space planning and modern design solutions by interior designer Merima Ćišić.
+        </span>
       </div>
     </section>
   );
