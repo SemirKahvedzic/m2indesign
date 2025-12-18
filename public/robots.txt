@@ -18,6 +18,3 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://m2indesign.com/sitemap.xml
-
-# Crawl-delay for polite crawling (optional, not all bots honor this)
-Crawl-delay: 1
