@@ -9,7 +9,7 @@ import { useEffect } from "react";
 
 const Index = () => {
   useEffect(() => {
-    document.title = "m²indesign | Interior Design Sarajevo | Merima Ćišić";
+    document.title = "m2indesign | Homepage";
   }, []);
 
   // Handle hash navigation on page load and browser back/forward
@@ -45,7 +45,7 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>m²indesign | Interior Design & Architecture | Sarajevo, Bosnia</title>
+        <title>m2indesign | Homepage</title>
         <meta 
           name="description" 
           content="Professional interior design in Sarajevo by Merima Ćišić. Residential apartments, restaurants, cafes, and commercial spaces. Expert space planning since 2021." 
