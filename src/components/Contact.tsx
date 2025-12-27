@@ -24,7 +24,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">Email</p>
-                  <a href="mailto:cisicmerima98@gmail.com" className="text-sm md:text-lg hover:text-primary transition-colors break-all" aria-label="Send email to Merima Ćišić for interior design inquiries">
+                  <a href="mailto:cisicmerima98@gmail.com" className="text-sm md:text-lg hover:text-accent-foreground transition-colors break-all" aria-label="Send email to Merima Ćišić for interior design inquiries">
                     cisicmerima98@gmail.com
                   </a>
                 </div>
@@ -36,7 +36,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs md:text-sm text-muted-foreground mb-1">LinkedIn</p>
-                  <a href="https://www.linkedin.com/in/cisicmerima/" target="_blank" rel="noopener noreferrer" className="text-sm md:text-lg hover:text-primary transition-colors" aria-label="Connect with Merima Ćišić on LinkedIn">
+                  <a href="https://www.linkedin.com/in/cisicmerima/" target="_blank" rel="noopener noreferrer" className="text-sm md:text-lg hover:text-accent-foreground transition-colors" aria-label="Connect with Merima Ćišić on LinkedIn">
                     Merima Ćišić
                   </a>
                 </div>
