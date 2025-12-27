@@ -11,7 +11,7 @@ const About = () => {
     role: "Interior Designer",
     company: "Projektni biro Arhitekt",
     period: "Nov 2021 - Apr 2023",
-    description: "Worked on diverse architectural and interior design projects across Bosnia and Herzegovina, including hospitality venues and residential renovations"
+    description: "Creating innovative interior design solutions for residential apartments and commercial spaces in Sarajevo, specializing in space planning and modern aesthetics."
   }];
   
   const education = [{
