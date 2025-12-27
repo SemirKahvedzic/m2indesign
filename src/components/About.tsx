@@ -6,12 +6,12 @@ const About = () => {
     role: "Interior Designer",
     company: "Four Lines",
     period: "Jan 2024 - Jun 2025",
-    description: "Creating innovative interior design solutions for residential apartments and commercial spaces in Sarajevo, specializing in space planning and modern aesthetics"
+    description: "Creating innovative interior design solutions for residential apartments and commercial spaces in Sarajevo, specializing in space planning and modern aesthetics."
   }, {
     role: "Interior Designer",
     company: "Projektni biro Arhitekt",
     period: "Nov 2021 - Apr 2023",
-    description: "Worked on diverse architectural and interior design projects across Bosnia and Herzegovina, including hospitality venues and residential renovations"
+    description: "Worked on diverse architectural and interior design projects across Bosnia and Herzegovina, including hospitality venues and residential renovations."
   }];
   
   const education = [{
