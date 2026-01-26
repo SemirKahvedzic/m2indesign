@@ -8,28 +8,28 @@ import FadeInView from "./FadeInView";
 
 const faqs = [
   {
-    question: "What services do you offer?",
-    answer: "I offer comprehensive interior design services including space planning, concept development, 3D visualization, material selection, furniture sourcing, and project management for residential, commercial, and hospitality spaces."
+    question: "What types of projects do you specialize in?",
+    answer: "I specialize in residential interiors (apartments and private homes), hospitality design (restaurants and cafes), and unique spaces like Montessori playrooms. My portfolio includes projects across Sarajevo and the Bjelašnica region, ranging from cozy apartments to full-scale restaurant renovations."
   },
   {
-    question: "What is your design process?",
-    answer: "My design process begins with an initial consultation to understand your vision and requirements. This is followed by concept development, 3D visualizations, material and furniture selection, and finally, project implementation with regular progress updates."
+    question: "What does your design process look like?",
+    answer: "Every project starts with understanding your vision through an initial consultation. From there, I develop concepts with mood boards and 3D visualizations, followed by detailed space planning, material selection, and furniture specification. I guide you through each phase until the final implementation."
+  },
+  {
+    question: "Do you provide 3D visualizations?",
+    answer: "Yes, 3D visualization is a core part of my service. It allows you to experience your space before any construction begins, making it easier to refine details and ensure the final result matches your expectations."
   },
   {
     question: "How long does a typical project take?",
-    answer: "Project timelines vary depending on scope and complexity. A single room design typically takes 4-6 weeks, while full apartment or commercial projects can take 2-4 months from concept to completion."
+    answer: "Timelines depend on project scope. A single room or small apartment typically takes 4-6 weeks for the design phase. Larger projects like restaurants or complete apartment renovations may take 2-4 months from concept to final design delivery."
   },
   {
-    question: "Do you work with clients outside of Sarajevo?",
-    answer: "Yes, I work with clients throughout Bosnia and Herzegovina and can also collaborate remotely with international clients for design consultations and project planning."
+    question: "Do you work on projects outside Sarajevo?",
+    answer: "Absolutely. While I'm based in Sarajevo, I've completed projects in the Bjelašnica mountain area and work with clients throughout Bosnia and Herzegovina. Remote consultations are also available for clients who aren't local."
   },
   {
-    question: "What is included in the initial consultation?",
-    answer: "The initial consultation includes a site visit (or virtual meeting), discussion of your needs and style preferences, preliminary ideas, and an overview of the project scope, timeline, and budget considerations."
-  },
-  {
-    question: "Can you work within my budget?",
-    answer: "Absolutely. I work with various budgets and can tailor solutions to meet your financial requirements while maintaining design quality. Transparent communication about budget expectations is part of my process."
+    question: "What should I prepare for our first meeting?",
+    answer: "It helps to have photos of your space, any inspiration images you've collected, and a general idea of your budget and timeline. Don't worry if you're unsure about style—discovering what works for you is part of our collaboration."
   }
 ];
 
