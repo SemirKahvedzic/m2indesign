@@ -217,7 +217,7 @@ class SilktideCookieBanner {
   getBannerContent() {
     const bannerDescription =
       this.config.text?.banner?.description ||
-      '<p>We use cookies on our site to enhance your user experience, provide personalized content, and analyze our traffic. <a href="/cookie-policy" style="color: hsl(24, 90%, 50%); text-decoration: underline;">Cookie Policy</a>.</p>';
+      '<p>We use cookies on our site to enhance your user experience, provide personalized content, and analyze our traffic. <a href="/cookie-policy" style="color: hsl(30, 8%, 15%); text-decoration: underline;">Cookie Policy</a>.</p>';
 
     const acceptAllButtonText = this.config.text?.banner?.acceptAllButtonText || 'Accept all';
     const acceptAllButtonLabel = this.config.text?.banner?.acceptAllButtonAccessibleLabel;
