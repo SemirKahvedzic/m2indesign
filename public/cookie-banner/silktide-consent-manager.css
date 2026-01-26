@@ -326,10 +326,17 @@
   box-shadow: 0 4px 20px rgba(43, 40, 37, 0.08);
 }
 
-/* Responsive */
+/* Responsive - Mobile */
 @media (max-width: 640px) {
   #silktide-banner {
     padding: 1.25rem 1rem;
+    width: 94%;
+    max-width: none;
+  }
+
+  #silktide-banner p {
+    font-size: 0.85rem;
+    margin-bottom: 0.75rem;
   }
 
   #silktide-banner .actions {
@@ -338,18 +345,23 @@
   }
 
   #silktide-banner .actions-row {
-    justify-content: space-between;
+    justify-content: center;
+    flex-wrap: wrap;
   }
 
-  #silktide-banner .st-button--primary,
-  #silktide-banner .preferences {
+  #silktide-banner .st-button--primary {
     width: 100%;
     text-align: center;
+    padding: 0.75rem 1rem;
+  }
+
+  #silktide-banner .preferences {
+    padding: 0.5rem;
   }
 
   #silktide-modal {
     width: 95%;
-    max-height: 90vh;
+    max-height: 85vh;
   }
 
   #silktide-modal header,
@@ -360,6 +372,15 @@
     padding-right: 1rem;
   }
 
+  #silktide-modal header {
+    padding-top: 1rem;
+    padding-bottom: 0.75rem;
+  }
+
+  #silktide-modal header h2 {
+    font-size: 1.1rem;
+  }
+
   #cookie-preferences .cookie-type-content {
     flex-direction: column;
     gap: 0.75rem;
@@ -367,5 +388,59 @@
 
   #cookie-preferences .switch {
     align-self: flex-start;
+  }
+
+  #cookie-preferences fieldset {
+    padding: 0.75rem;
+  }
+
+  #cookie-preferences legend {
+    font-size: 0.9rem;
+  }
+
+  #cookie-preferences .cookie-type-description {
+    font-size: 0.8rem;
+  }
+
+  #silktide-modal footer {
+    flex-direction: column;
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  #silktide-modal footer .st-button--primary {
+    padding: 0.75rem 1rem;
+  }
+
+  #silktide-cookie-icon {
+    width: 44px;
+    height: 44px;
+    bottom: 1rem;
+    left: 1rem;
+  }
+
+  #silktide-cookie-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Responsive - Tablet (iPad) */
+@media (min-width: 641px) and (max-width: 1024px) {
+  #silktide-banner {
+    max-width: 480px;
+    padding: 1.5rem;
+  }
+
+  #silktide-banner p {
+    font-size: 0.875rem;
+  }
+
+  #silktide-modal {
+    max-width: 500px;
+  }
+
+  #silktide-cookie-icon {
+    width: 46px;
+    height: 46px;
   }
 }

@@ -17,27 +17,27 @@ const CookiePolicy = () => {
       
       <Navigation />
       
-      <main className="min-h-screen bg-background pt-24 pb-16">
-        <div className="container max-w-3xl mx-auto px-6">
+      <main className="min-h-screen bg-background pt-20 md:pt-24 pb-12 md:pb-16">
+        <div className="container max-w-3xl mx-auto px-4 sm:px-6">
           <Link 
             to="/" 
-            className="inline-flex items-center text-muted-foreground hover:text-accent transition-colors mb-8"
+            className="inline-flex items-center text-sm text-muted-foreground hover:text-accent transition-colors mb-6 md:mb-8"
           >
             ← Back to Home
           </Link>
           
-          <h1 className="text-3xl md:text-4xl font-light text-foreground mb-8">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-light text-foreground mb-6 md:mb-8">
             Cookie Policy
           </h1>
           
-          <div className="prose prose-warm max-w-none space-y-8 text-foreground/80">
-            <p className="text-lg leading-relaxed">
+          <div className="prose prose-warm max-w-none space-y-6 md:space-y-8 text-foreground/80 text-sm sm:text-base">
+            <p className="text-base sm:text-lg leading-relaxed">
               This Cookie Policy explains how m²indesign ("we", "us", or "our") uses cookies 
               and similar technologies when you visit our website.
             </p>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">What Are Cookies?</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">What Are Cookies?</h2>
               <p>
                 Cookies are small text files that are stored on your device (computer, tablet, 
                 or mobile phone) when you visit a website. They help the website remember your 
@@ -46,9 +46,9 @@ const CookiePolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Types of Cookies We Use</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Types of Cookies We Use</h2>
               
-              <div className="bg-muted/30 border border-border rounded-lg p-6 space-y-4">
+              <div className="bg-muted/30 border border-border rounded-lg p-4 sm:p-6 space-y-3 sm:space-y-4">
                 <h3 className="font-medium text-foreground">Essential Cookies</h3>
                 <p className="text-sm">
                   These cookies are necessary for the website to function properly. They enable 
@@ -62,7 +62,7 @@ const CookiePolicy = () => {
                 </ul>
               </div>
               
-              <div className="bg-muted/30 border border-border rounded-lg p-6 space-y-4">
+              <div className="bg-muted/30 border border-border rounded-lg p-4 sm:p-6 space-y-3 sm:space-y-4">
                 <h3 className="font-medium text-foreground">Analytics Cookies</h3>
                 <p className="text-sm">
                   These cookies help us understand how visitors interact with our website by 
@@ -76,7 +76,7 @@ const CookiePolicy = () => {
                 </ul>
               </div>
               
-              <div className="bg-muted/30 border border-border rounded-lg p-6 space-y-4">
+              <div className="bg-muted/30 border border-border rounded-lg p-4 sm:p-6 space-y-3 sm:space-y-4">
                 <h3 className="font-medium text-foreground">Marketing Cookies</h3>
                 <p className="text-sm">
                   These cookies are used to track visitors across websites to display relevant 
@@ -91,7 +91,7 @@ const CookiePolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Managing Your Cookie Preferences</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Managing Your Cookie Preferences</h2>
               <p>
                 When you first visit our website, you will see a cookie banner that allows you 
                 to accept or reject non-essential cookies. You can change your preferences at 
@@ -105,7 +105,7 @@ const CookiePolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Third-Party Cookies</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Third-Party Cookies</h2>
               <p>
                 Some cookies on our website are set by third-party services that appear on our 
                 pages. We do not control these cookies and recommend reviewing the privacy 
@@ -126,7 +126,7 @@ const CookiePolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Updates to This Policy</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Updates to This Policy</h2>
               <p>
                 We may update this Cookie Policy from time to time to reflect changes in our 
                 practices or for other operational, legal, or regulatory reasons. We encourage 
@@ -138,7 +138,7 @@ const CookiePolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Contact Us</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Contact Us</h2>
               <p>
                 If you have any questions about our use of cookies, please contact us at{" "}
                 <a 

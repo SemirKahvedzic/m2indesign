@@ -17,28 +17,28 @@ const PrivacyPolicy = () => {
       
       <Navigation />
       
-      <main className="min-h-screen bg-background pt-24 pb-16">
-        <div className="container max-w-3xl mx-auto px-6">
+      <main className="min-h-screen bg-background pt-20 md:pt-24 pb-12 md:pb-16">
+        <div className="container max-w-3xl mx-auto px-4 sm:px-6">
           <Link 
             to="/" 
-            className="inline-flex items-center text-muted-foreground hover:text-accent transition-colors mb-8"
+            className="inline-flex items-center text-sm text-muted-foreground hover:text-accent transition-colors mb-6 md:mb-8"
           >
             ← Back to Home
           </Link>
           
-          <h1 className="text-3xl md:text-4xl font-light text-foreground mb-8">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-light text-foreground mb-6 md:mb-8">
             Privacy Policy
           </h1>
           
-          <div className="prose prose-warm max-w-none space-y-8 text-foreground/80">
-            <p className="text-lg leading-relaxed">
+          <div className="prose prose-warm max-w-none space-y-6 md:space-y-8 text-foreground/80 text-sm sm:text-base">
+            <p className="text-base sm:text-lg leading-relaxed">
               At m²indesign, we are committed to protecting your privacy. This Privacy Policy 
               explains how we collect, use, disclose, and safeguard your information when you 
               visit our website.
             </p>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Information We Collect</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Information We Collect</h2>
               
               <h3 className="font-medium text-foreground">Information You Provide</h3>
               <p>
@@ -69,7 +69,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">How We Use Your Information</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">How We Use Your Information</h2>
               <p>We use the information we collect to:</p>
               <ul className="list-disc list-inside space-y-1">
                 <li>Respond to your inquiries and provide customer support</li>
@@ -82,7 +82,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Legal Basis for Processing (GDPR)</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Legal Basis for Processing (GDPR)</h2>
               <p>
                 If you are located in the European Economic Area (EEA), we process your personal 
                 data based on the following legal grounds:
@@ -96,7 +96,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Data Sharing and Disclosure</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Data Sharing and Disclosure</h2>
               <p>
                 We do not sell, trade, or rent your personal information to third parties. 
                 We may share your information in the following circumstances:
@@ -109,11 +109,11 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Your Rights</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Your Rights</h2>
               <p>
                 Depending on your location, you may have the following rights regarding your personal data:
               </p>
-              <div className="bg-muted/30 border border-border rounded-lg p-6 space-y-3">
+              <div className="bg-muted/30 border border-border rounded-lg p-4 sm:p-6 space-y-2 sm:space-y-3 text-sm">
                 <p><strong>Right to Access:</strong> Request a copy of the personal data we hold about you</p>
                 <p><strong>Right to Rectification:</strong> Request correction of inaccurate or incomplete data</p>
                 <p><strong>Right to Erasure:</strong> Request deletion of your personal data ("right to be forgotten")</p>
@@ -128,7 +128,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Data Retention</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Data Retention</h2>
               <p>
                 We retain your personal information only for as long as necessary to fulfill 
                 the purposes for which it was collected, or as required by law. When data is 
@@ -137,7 +137,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Data Security</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Data Security</h2>
               <p>
                 We implement appropriate technical and organizational measures to protect your 
                 personal information against unauthorized access, alteration, disclosure, or 
@@ -147,7 +147,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Cookies</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Cookies</h2>
               <p>
                 Our website uses cookies to enhance your browsing experience. For detailed 
                 information about the cookies we use and how to manage them, please see our{" "}
@@ -158,7 +158,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Third-Party Links</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Third-Party Links</h2>
               <p>
                 Our website may contain links to third-party websites. We are not responsible 
                 for the privacy practices or content of these external sites. We encourage you 
@@ -167,7 +167,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Children's Privacy</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Children's Privacy</h2>
               <p>
                 Our website is not intended for children under the age of 16. We do not 
                 knowingly collect personal information from children. If you believe we have 
@@ -176,7 +176,7 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Changes to This Policy</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Changes to This Policy</h2>
               <p>
                 We may update this Privacy Policy from time to time to reflect changes in our 
                 practices or for legal, operational, or regulatory reasons. We will notify you 
@@ -189,12 +189,12 @@ const PrivacyPolicy = () => {
             </section>
             
             <section className="space-y-4">
-              <h2 className="text-xl font-medium text-foreground">Contact Us</h2>
+              <h2 className="text-lg sm:text-xl font-medium text-foreground">Contact Us</h2>
               <p>
                 If you have any questions about this Privacy Policy or wish to exercise your 
                 data protection rights, please contact us at:
               </p>
-              <div className="bg-muted/30 border border-border rounded-lg p-6">
+              <div className="bg-muted/30 border border-border rounded-lg p-4 sm:p-6">
                 <p className="font-medium text-foreground">m²indesign</p>
                 <p>Merima Ćišić</p>
                 <p>Sarajevo, Bosnia and Herzegovina</p>
