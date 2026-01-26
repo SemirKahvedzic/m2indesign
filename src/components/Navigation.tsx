@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string | null>("home");
   const location = useLocation();
+  const navigate = useNavigate();
   
   // Check if we're on the home page
   const isHomePage = location.pathname === "/";
@@ -74,7 +75,14 @@ const Navigation = () => {
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled ? "bg-background/98 backdrop-blur-md shadow-lg border-b border-border/50" : "bg-gradient-to-b from-background/80 to-transparent backdrop-blur-sm"}`}>
         <div className="container-custom md:px-12 lg:px-24 px-4">
           <div className="flex items-center justify-between h-16 md:h-24">
-            <button onClick={() => scrollToSection("home")} className="relative text-lg md:text-2xl font-light tracking-[0.2em] hover:opacity-70 transition-all duration-300 group">
+            <button onClick={() => {
+              if (!isHomePage) {
+                navigate("/");
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              } else {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }
+            }} className="relative text-lg md:text-2xl font-light tracking-[0.2em] hover:opacity-70 transition-all duration-300 group">
               <span className="relative z-10">m²indesign</span>
               <span className="absolute inset-x-0 -bottom-1 h-px bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
             </button>
