@@ -332,39 +332,50 @@
 /* Responsive - Mobile */
 @media (max-width: 640px) {
   #silktide-banner {
-    padding: 1.25rem 1rem;
-    width: 94%;
+    bottom: 1rem;
+    right: 1rem;
+    left: 1rem;
+    width: auto;
     max-width: none;
+    padding: 1.25rem 1rem;
+    border-radius: 6px;
   }
 
   #silktide-banner p {
     font-size: 0.85rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
   }
 
   #silktide-banner .actions {
     flex-direction: column;
     align-items: stretch;
+    gap: 0.5rem;
   }
 
   #silktide-banner .actions-row {
     justify-content: center;
     flex-wrap: wrap;
+    gap: 0.5rem;
   }
 
   #silktide-banner .st-button--primary {
     width: 100%;
     text-align: center;
-    padding: 0.75rem 1rem;
+    padding: 0.875rem 1rem;
+    font-size: 0.9rem;
   }
 
   #silktide-banner .preferences {
-    padding: 0.5rem;
+    padding: 0.625rem;
+    text-align: center;
+    width: 100%;
   }
 
   #silktide-modal {
-    width: 95%;
-    max-height: 85vh;
+    width: 94%;
+    max-height: 80vh;
+    border-radius: 8px;
   }
 
   #silktide-modal header,
@@ -411,7 +422,7 @@
   }
 
   #silktide-modal footer .st-button--primary {
-    padding: 0.75rem 1rem;
+    padding: 0.875rem 1rem;
   }
 
   #silktide-cookie-icon {
@@ -430,20 +441,35 @@
 /* Responsive - Tablet (iPad) */
 @media (min-width: 641px) and (max-width: 1024px) {
   #silktide-banner {
-    max-width: 480px;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    max-width: 380px;
     padding: 1.5rem;
+    border-radius: 6px;
   }
 
   #silktide-banner p {
     font-size: 0.875rem;
+    line-height: 1.55;
+  }
+
+  #silktide-banner .actions {
+    gap: 0.625rem;
+  }
+
+  #silktide-banner .st-button--primary {
+    padding: 0.75rem 1.25rem;
   }
 
   #silktide-modal {
-    max-width: 500px;
+    max-width: 480px;
+    border-radius: 8px;
   }
 
   #silktide-cookie-icon {
     width: 46px;
     height: 46px;
+    bottom: 1.25rem;
+    left: 1.25rem;
   }
 }
