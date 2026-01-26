@@ -156,7 +156,7 @@ const PrivacyPolicy = () => {
               <p>
                 Our website uses cookies to enhance your browsing experience. For detailed 
                 information about the cookies we use and how to manage them, please see our{" "}
-                <Link to="/cookie-policy" className="text-accent hover:underline">
+                <Link to="/cookie-policy" className="text-primary font-medium hover:underline">
                   Cookie Policy
                 </Link>.
               </p>
@@ -207,7 +207,7 @@ const PrivacyPolicy = () => {
                   Email:{" "}
                   <a 
                     href="mailto:cisicmerima98@gmail.com" 
-                    className="text-accent hover:underline"
+                    className="text-primary font-medium hover:underline"
                   >
                     cisicmerima98@gmail.com
                   </a>

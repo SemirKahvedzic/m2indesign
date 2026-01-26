@@ -122,7 +122,7 @@ const CookiePolicy = () => {
                     href="https://policies.google.com/privacy" 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="text-accent hover:underline"
+                    className="text-primary font-medium hover:underline"
                   >
                     Google Privacy Policy
                   </a>
@@ -148,7 +148,7 @@ const CookiePolicy = () => {
                 If you have any questions about our use of cookies, please contact us at{" "}
                 <a 
                   href="mailto:cisicmerima98@gmail.com" 
-                  className="text-accent hover:underline"
+                  className="text-primary font-medium hover:underline"
                 >
                   cisicmerima98@gmail.com
                 </a>
