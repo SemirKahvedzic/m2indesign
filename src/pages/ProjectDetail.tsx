@@ -2,13 +2,23 @@ import { useParams, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { projects } from "@/data/projects";
 import { ArrowLeft, ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 
 const ProjectDetail = () => {
   const { slug } = useParams();
   const project = projects.find((p) => p.slug === slug);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
+
+  // Get sorted projects for navigation (same order as gallery)
+  const sortedProjects = useMemo(() => 
+    [...projects].sort((a, b) => a.title.localeCompare(b.title)), 
+    []
+  );
+  
+  const currentIndex = sortedProjects.findIndex((p) => p.slug === slug);
+  const prevProject = currentIndex > 0 ? sortedProjects[currentIndex - 1] : null;
+  const nextProject = currentIndex < sortedProjects.length - 1 ? sortedProjects[currentIndex + 1] : null;
 
   const siteUrl = "https://m2indesign.com";
   const pageUrl = `${siteUrl}/project/${slug}`;
@@ -249,6 +259,41 @@ const ProjectDetail = () => {
               </nav>
             )}
           </section>
+
+          {/* Project Navigation */}
+          <nav className="mt-16 pt-8 border-t border-border" aria-label="Project navigation">
+            <div className="flex justify-between items-center gap-4">
+              {prevProject ? (
+                <Link
+                  to={`/project/${prevProject.slug}`}
+                  className="group flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  <ChevronLeft className="w-5 h-5 transition-transform group-hover:-translate-x-1" />
+                  <div className="text-left">
+                    <span className="text-xs uppercase tracking-wide block">Previous</span>
+                    <span className="text-sm md:text-base font-light">{prevProject.title}</span>
+                  </div>
+                </Link>
+              ) : (
+                <div />
+              )}
+              
+              {nextProject ? (
+                <Link
+                  to={`/project/${nextProject.slug}`}
+                  className="group flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors text-right"
+                >
+                  <div>
+                    <span className="text-xs uppercase tracking-wide block">Next</span>
+                    <span className="text-sm md:text-base font-light">{nextProject.title}</span>
+                  </div>
+                  <ChevronRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+                </Link>
+              ) : (
+                <div />
+              )}
+            </div>
+          </nav>
         </article>
       </main>
 
