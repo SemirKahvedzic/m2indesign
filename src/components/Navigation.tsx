@@ -42,21 +42,30 @@ const Navigation = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [isHomePage]);
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      // Update URL hash for non-home sections
-      if (id === "home") {
-        window.history.pushState(null, "", "/");
-      } else {
-        window.history.pushState(null, "", `#${id}`);
-      }
-      
-      element.scrollIntoView({
-        behavior: "smooth"
-      });
-    }
+  const handleNavClick = (id: string) => {
     setIsMobileMenuOpen(false);
+    
+    if (!isHomePage) {
+      // Navigate to homepage with hash, Index.tsx handles the scroll
+      if (id === "home") {
+        navigate("/");
+      } else {
+        navigate(`/#${id}`);
+      }
+    } else {
+      // On homepage, just scroll to section
+      const element = document.getElementById(id);
+      if (element) {
+        if (id === "home") {
+          window.history.pushState(null, "", "/");
+        } else {
+          window.history.pushState(null, "", `#${id}`);
+        }
+        element.scrollIntoView({
+          behavior: "smooth"
+        });
+      }
+    }
   };
   const menuItems = [{
     id: "home",
@@ -89,7 +98,7 @@ const Navigation = () => {
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex gap-10">
-              {menuItems.map(item => <button key={item.id} onClick={() => scrollToSection(item.id)} className={`relative text-sm font-light tracking-widest uppercase transition-colors duration-300 group ${activeSection === item.id ? "text-primary" : "hover:text-primary"}`}>
+              {menuItems.map(item => <button key={item.id} onClick={() => handleNavClick(item.id)} className={`relative text-sm font-light tracking-widest uppercase transition-colors duration-300 group ${activeSection === item.id ? "text-primary" : "hover:text-primary"}`}>
                   {item.label}
                   <span className={`absolute inset-x-0 -bottom-1 h-px bg-primary transition-transform duration-300 origin-left ${activeSection === item.id ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} />
                 </button>)}
@@ -106,7 +115,7 @@ const Navigation = () => {
       {/* Mobile Menu Overlay */}
       {isMobileMenuOpen && <div className="fixed inset-0 bg-background/95 backdrop-blur-md z-40 md:hidden" onClick={() => setIsMobileMenuOpen(false)}>
           <div className="flex flex-col items-center justify-center min-h-screen gap-8 px-6">
-            {menuItems.map(item => <button key={item.id} onClick={() => scrollToSection(item.id)} className={`relative text-3xl font-light tracking-widest uppercase transition-colors duration-300 ${activeSection === item.id ? "text-primary" : "hover:text-primary"}`}>
+            {menuItems.map(item => <button key={item.id} onClick={() => handleNavClick(item.id)} className={`relative text-3xl font-light tracking-widest uppercase transition-colors duration-300 ${activeSection === item.id ? "text-primary" : "hover:text-primary"}`}>
                 {item.label}
                 {activeSection === item.id && (
                   <span className="absolute inset-x-0 -bottom-2 h-0.5 bg-primary" />
