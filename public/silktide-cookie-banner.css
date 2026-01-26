@@ -1,0 +1,382 @@
+/* Silktide Cookie Banner Styles - Matching m²indesign Design System */
+
+/* Backdrop */
+#silktide-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background-color: rgba(43, 40, 37, 0.5);
+  backdrop-filter: blur(2px);
+  display: none;
+}
+
+/* Banner */
+#silktide-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background-color: hsl(40, 20%, 98%);
+  border-top: 1px solid hsl(35, 15%, 85%);
+  padding: 1.5rem 2rem;
+  box-shadow: 0 -4px 20px rgba(43, 40, 37, 0.08);
+  font-family: inherit;
+}
+
+#silktide-banner p {
+  color: hsl(30, 8%, 25%);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0 0 1rem 0;
+  max-width: 800px;
+}
+
+#silktide-banner .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#silktide-banner .actions-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Primary Buttons */
+#silktide-banner .st-button--primary {
+  background-color: hsl(30, 8%, 15%);
+  color: hsl(38, 30%, 96%);
+  border: none;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.025em;
+}
+
+#silktide-banner .st-button--primary:hover {
+  background-color: hsl(30, 8%, 25%);
+}
+
+#silktide-banner .st-button--primary:focus {
+  outline: 2px solid hsl(30, 8%, 15%);
+  outline-offset: 2px;
+}
+
+/* Preferences Button */
+#silktide-banner .preferences {
+  background: transparent;
+  border: 1px solid hsl(35, 15%, 85%);
+  color: hsl(30, 8%, 15%);
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#silktide-banner .preferences:hover {
+  background-color: hsl(35, 20%, 90%);
+  border-color: hsl(30, 15%, 75%);
+}
+
+/* Silktide Logo */
+#silktide-banner .silktide-logo {
+  display: flex;
+  align-items: center;
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+}
+
+#silktide-banner .silktide-logo:hover {
+  opacity: 0.6;
+}
+
+#silktide-banner .silktide-logo svg {
+  width: 18px;
+  height: 18px;
+  fill: hsl(30, 8%, 45%);
+}
+
+/* Modal */
+#silktide-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10000;
+  background-color: hsl(40, 20%, 98%);
+  border: 1px solid hsl(35, 15%, 85%);
+  width: 90%;
+  max-width: 520px;
+  max-height: 85vh;
+  overflow-y: auto;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(43, 40, 37, 0.15);
+}
+
+#silktide-modal header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.5rem 1.5rem 1rem;
+  border-bottom: 1px solid hsl(35, 15%, 85%);
+}
+
+#silktide-modal header h2 {
+  color: hsl(30, 8%, 15%);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+#silktide-modal .modal-close {
+  background: transparent;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+  color: hsl(30, 8%, 45%);
+  transition: color 0.3s ease;
+}
+
+#silktide-modal .modal-close:hover {
+  color: hsl(30, 8%, 15%);
+}
+
+#silktide-modal .modal-close svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+#silktide-modal > p {
+  color: hsl(30, 8%, 35%);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  padding: 1rem 1.5rem;
+  margin: 0;
+}
+
+/* Cookie Preferences Section */
+#cookie-preferences {
+  padding: 0 1.5rem 1rem;
+}
+
+#cookie-preferences fieldset {
+  border: 1px solid hsl(35, 15%, 85%);
+  padding: 1rem;
+  margin: 0 0 0.75rem 0;
+  background-color: hsl(0, 0%, 100%);
+}
+
+#cookie-preferences legend {
+  color: hsl(30, 8%, 15%);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0 0.5rem;
+}
+
+#cookie-preferences .cookie-type-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+#cookie-preferences .cookie-type-description {
+  color: hsl(30, 8%, 45%);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* Toggle Switch */
+#cookie-preferences .switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  min-width: 60px;
+}
+
+#cookie-preferences .switch input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+#cookie-preferences .switch__pill {
+  width: 44px;
+  height: 24px;
+  background-color: hsl(35, 15%, 85%);
+  border-radius: 12px;
+  transition: background-color 0.3s ease;
+}
+
+#cookie-preferences .switch__dot {
+  position: absolute;
+  left: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  transition: left 0.3s ease;
+}
+
+#cookie-preferences .switch input:checked + .switch__pill {
+  background-color: hsl(30, 8%, 15%);
+}
+
+#cookie-preferences .switch input:checked ~ .switch__dot {
+  left: 23px;
+}
+
+#cookie-preferences .switch input:disabled + .switch__pill {
+  opacity: 0.6;
+}
+
+#cookie-preferences .switch input:disabled ~ .switch__dot {
+  opacity: 0.8;
+}
+
+#cookie-preferences .switch__off,
+#cookie-preferences .switch__on {
+  position: absolute;
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+#cookie-preferences .switch__off {
+  right: -28px;
+  color: hsl(30, 8%, 55%);
+}
+
+#cookie-preferences .switch__on {
+  right: -24px;
+  color: hsl(30, 8%, 35%);
+}
+
+/* Modal Footer */
+#silktide-modal footer {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem 1.5rem;
+  border-top: 1px solid hsl(35, 15%, 85%);
+  background-color: hsl(38, 30%, 96%);
+}
+
+#silktide-modal footer .st-button--primary {
+  background-color: hsl(30, 8%, 15%);
+  color: hsl(38, 30%, 96%);
+  border: none;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex: 1;
+}
+
+#silktide-modal footer .st-button--primary:hover {
+  background-color: hsl(30, 8%, 25%);
+}
+
+/* Cookie Icon */
+#silktide-cookie-icon {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  z-index: 9997;
+  width: 48px;
+  height: 48px;
+  background-color: hsl(30, 8%, 15%);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(43, 40, 37, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#silktide-cookie-icon:hover {
+  background-color: hsl(30, 8%, 25%);
+  transform: scale(1.05);
+}
+
+#silktide-cookie-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: hsl(38, 30%, 96%);
+}
+
+/* Position variants */
+#silktide-cookie-icon.bottom-right {
+  left: auto;
+  right: 1.25rem;
+}
+
+#silktide-banner.top {
+  bottom: auto;
+  top: 0;
+  border-top: none;
+  border-bottom: 1px solid hsl(35, 15%, 85%);
+  box-shadow: 0 4px 20px rgba(43, 40, 37, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  #silktide-banner {
+    padding: 1.25rem 1rem;
+  }
+
+  #silktide-banner .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #silktide-banner .actions-row {
+    justify-content: space-between;
+  }
+
+  #silktide-banner .st-button--primary,
+  #silktide-banner .preferences {
+    width: 100%;
+    text-align: center;
+  }
+
+  #silktide-modal {
+    width: 95%;
+    max-height: 90vh;
+  }
+
+  #silktide-modal header,
+  #silktide-modal > p,
+  #cookie-preferences,
+  #silktide-modal footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  #cookie-preferences .cookie-type-content {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  #cookie-preferences .switch {
+    align-self: flex-start;
+  }
+}
