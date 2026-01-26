@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: "How long does a typical project take?",
-    answer: "Timelines depend on project scope. A single room or small apartment typically takes 4-6 weeks for the design phase. Larger projects like restaurants or complete apartment renovations may take 2-4 months from concept to final design delivery."
+    answer: "Timelines depend on project scope. A single room or small apartment typically takes 3-4 weeks for the design phase. Larger projects like restaurants or complete apartment renovations may take 4-6 weeks from concept to final design delivery."
   },
   {
     question: "Do you work on projects outside Sarajevo?",
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: "What should I prepare for our first meeting?",
-    answer: "It helps to have photos of your space, any inspiration images you've collected, and a general idea of your budget and timeline. Don't worry if you're unsure about style—discovering what works for you is part of our collaboration."
+    answer: "It helps to have photos of your space, any inspiration images you've collected, and a general idea of your budget and timeline. Don't worry if you're unsure about style. Discovering what works for you is part of our collaboration."
   }
 ];
 
