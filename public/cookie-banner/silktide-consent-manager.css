@@ -48,43 +48,49 @@
   gap: 0.75rem;
 }
 
-/* Primary Buttons */
+/* Primary Buttons - Orange outlined style */
 #silktide-banner .st-button--primary {
-  background-color: hsl(30, 8%, 15%);
-  color: hsl(38, 30%, 96%);
-  border: none;
-  padding: 0.625rem 1.25rem;
+  background-color: transparent;
+  color: hsl(24, 90%, 50%);
+  border: 2px solid hsl(24, 90%, 50%);
+  padding: 0.625rem 1.5rem;
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   letter-spacing: 0.025em;
+  border-radius: 4px;
 }
 
 #silktide-banner .st-button--primary:hover {
-  background-color: hsl(30, 8%, 25%);
+  background-color: hsl(24, 90%, 50%);
+  color: white;
 }
 
 #silktide-banner .st-button--primary:focus {
-  outline: 2px solid hsl(30, 8%, 15%);
+  outline: 2px solid hsl(24, 90%, 50%);
   outline-offset: 2px;
 }
 
-/* Preferences Button */
+/* Preferences Link */
 #silktide-banner .preferences {
   background: transparent;
-  border: 1px solid hsl(35, 15%, 85%);
-  color: hsl(30, 8%, 15%);
-  padding: 0.625rem 1.25rem;
+  border: none;
+  color: hsl(24, 90%, 50%);
+  padding: 0.625rem 0.5rem;
   font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
 }
 
 #silktide-banner .preferences:hover {
-  background-color: hsl(35, 20%, 90%);
-  border-color: hsl(30, 15%, 75%);
+  text-decoration: underline;
+}
+
+#silktide-banner .preferences::after {
+  content: " >";
 }
 
 /* Hide Silktide Logo */
