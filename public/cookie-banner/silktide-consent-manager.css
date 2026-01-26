@@ -48,11 +48,11 @@
   gap: 0.75rem;
 }
 
-/* Primary Buttons - Orange outlined style */
+/* Primary Buttons - Charcoal outlined style */
 #silktide-banner .st-button--primary {
   background-color: transparent;
-  color: hsl(24, 90%, 50%);
-  border: 2px solid hsl(24, 90%, 50%);
+  color: hsl(30, 8%, 15%);
+  border: 2px solid hsl(30, 8%, 15%);
   padding: 0.625rem 1.5rem;
   font-size: 0.875rem;
   font-weight: 600;
@@ -63,12 +63,12 @@
 }
 
 #silktide-banner .st-button--primary:hover {
-  background-color: hsl(24, 90%, 50%);
-  color: white;
+  background-color: hsl(30, 8%, 15%);
+  color: hsl(38, 30%, 96%);
 }
 
 #silktide-banner .st-button--primary:focus {
-  outline: 2px solid hsl(24, 90%, 50%);
+  outline: 2px solid hsl(30, 8%, 15%);
   outline-offset: 2px;
 }
 
@@ -76,7 +76,7 @@
 #silktide-banner .preferences {
   background: transparent;
   border: none;
-  color: hsl(24, 90%, 50%);
+  color: hsl(30, 8%, 35%);
   padding: 0.625rem 0.5rem;
   font-size: 0.875rem;
   font-weight: 500;
@@ -86,6 +86,7 @@
 }
 
 #silktide-banner .preferences:hover {
+  color: hsl(30, 8%, 15%);
   text-decoration: underline;
 }
 
@@ -233,7 +234,7 @@
 }
 
 #cookie-preferences .switch input:checked + .switch__pill {
-  background-color: hsl(24, 90%, 50%);
+  background-color: hsl(30, 8%, 25%);
 }
 
 #cookie-preferences .switch input:checked ~ .switch__dot {
@@ -241,7 +242,7 @@
 }
 
 #cookie-preferences .switch input:disabled + .switch__pill {
-  background-color: hsl(24, 90%, 50%);
+  background-color: hsl(30, 8%, 25%);
   opacity: 0.7;
 }
 
@@ -266,8 +267,8 @@
 
 #silktide-modal footer .st-button--primary {
   background-color: transparent;
-  color: hsl(24, 90%, 50%);
-  border: 2px solid hsl(24, 90%, 50%);
+  color: hsl(30, 8%, 15%);
+  border: 2px solid hsl(30, 8%, 15%);
   padding: 0.625rem 1.25rem;
   font-size: 0.875rem;
   font-weight: 600;
@@ -278,8 +279,8 @@
 }
 
 #silktide-modal footer .st-button--primary:hover {
-  background-color: hsl(24, 90%, 50%);
-  color: white;
+  background-color: hsl(30, 8%, 15%);
+  color: hsl(38, 30%, 96%);
 }
 
 /* Cookie Icon */
@@ -290,26 +291,26 @@
   z-index: 9997;
   width: 48px;
   height: 48px;
-  background-color: hsl(24, 90%, 50%);
+  background-color: hsl(30, 8%, 15%);
   border: none;
   border-radius: 50%;
   cursor: pointer;
   display: none;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+  box-shadow: 0 4px 12px rgba(43, 40, 37, 0.3);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 #silktide-cookie-icon:hover {
-  background-color: hsl(24, 90%, 45%);
+  background-color: hsl(30, 8%, 25%);
   transform: scale(1.05);
 }
 
 #silktide-cookie-icon svg {
   width: 24px;
   height: 24px;
-  fill: white;
+  fill: hsl(38, 30%, 96%);
 }
 
 /* Position variants */
