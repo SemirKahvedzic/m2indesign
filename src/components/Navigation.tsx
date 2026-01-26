@@ -1,12 +1,24 @@
 import { useState, useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState("home");
+  const [activeSection, setActiveSection] = useState<string | null>("home");
+  const location = useLocation();
+  
+  // Check if we're on the home page
+  const isHomePage = location.pathname === "/";
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
+
+      // Only track active section on home page
+      if (!isHomePage) {
+        setActiveSection(null);
+        return;
+      }
 
       // Determine active section based on scroll position
       const sections = ["home", "about", "projects", "contact"];
@@ -28,7 +40,7 @@ const Navigation = () => {
     handleScroll(); // Call once on mount
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [isHomePage]);
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
