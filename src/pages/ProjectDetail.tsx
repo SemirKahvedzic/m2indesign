@@ -112,6 +112,34 @@ const ProjectDetail = () => {
         {/* Additional SEO */}
         <meta name="author" content="Merima Ćišić" />
         <meta name="keywords" content={`interior design, ${project.category.toLowerCase()} design, ${project.title}, interior architecture, Sarajevo, Bosnia, space planning, modern interiors`} />
+
+        {/* JSON-LD BreadcrumbList */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://m2indesign.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://m2indesign.com/#projects"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": project.title,
+                "item": pageUrl
+              }
+            ]
+          })}
+        </script>
       </Helmet>
       <div className="min-h-screen bg-background">
         {/* Navigation */}

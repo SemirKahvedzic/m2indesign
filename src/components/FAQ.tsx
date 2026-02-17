@@ -4,6 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { Helmet } from "react-helmet-async";
 import FadeInView from "./FadeInView";
 
 const faqs = [
@@ -34,8 +35,26 @@ const faqs = [
 ];
 
 const FAQ = () => {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map(faq => ({
+      "@type": "Question",
+      "name": faq.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": faq.answer
+      }
+    }))
+  };
+
   return (
     <section id="faq" className="relative section-padding bg-secondary/30" aria-labelledby="faq-heading">
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify(faqSchema)}
+        </script>
+      </Helmet>
       <div className="container-custom max-w-3xl">
         <FadeInView>
           <h2 id="faq-heading" className="text-5xl md:text-6xl font-light text-center mb-12">
